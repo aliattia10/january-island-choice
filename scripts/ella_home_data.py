@@ -1,4 +1,4 @@
-"""Confirmed Ella home-flight options from Google Flights, 27 Nov 2026.
+"""Confirmed Ella home-flight options from Google Flights, 29 Nov 2026.
 
 Do not invent airline, times, or prices. Calendar-only / unverified rows
 are labelled as such. gf() is passed in so generated extra-date URLs match
@@ -198,11 +198,10 @@ def payload(gf) -> dict:
             note="Beats same-day Frankfurt €116.",
         ),
         opt(
-            19, "BIO", "HAJ", ["2026-12-23"], 88, "Vueling, Iberia", 1, "BCN",
+            19, "BIO", "HAJ", ["2026-12-23"], 106, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            badges=["cheapest_haj"],
-            note="Lands at home. The flight looks cheaper than Oviedo–Hannover €104 until you add the bus (~€31–50), which usually makes Oviedo cheaper.",
+            note="Lands at home. €106 is already more than Oviedo–Hannover €104 on the same day, and the bus (~€31–50) makes Bilbao worse.",
         ),
         opt(
             20, "OVD", "FRA", ["2026-12-17"], 91, "Air Europa", 1, "MAD",
@@ -220,7 +219,8 @@ def payload(gf) -> dict:
             22, "BIO", "HAJ", ["2026-12-30"], 98, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Lands at home. Plus the bus versus Oviedo–Hannover €137 that day may be close.",
+            badges=["cheapest_haj"],
+            note="Lands at home. Cheapest flight into Hannover (30 Dec). Plus the bus versus Oviedo–Hannover €137 that day may be close. On 23 Dec, Oviedo €104 beats Bilbao €106 even before the bus.",
         ),
         opt(
             23, "OVD", "HAJ", ["2026-12-23"], 104, "Vueling", 1, "BCN",
@@ -316,7 +316,7 @@ def payload(gf) -> dict:
         row["rank"] = i
 
     return {
-        "checked": "2026-11-28",
+        "checked": "2026-11-29",
         "window_start": "2026-12-17",
         "window_end": "2027-01-04",
         "options": options,
@@ -326,10 +326,10 @@ def payload(gf) -> dict:
             {
                 "airport": "HAJ",
                 "name": "Hannover",
-                "price_eur": 88,
+                "price_eur": 98,
                 "from": "BIO",
                 "verified": True,
-                "note": "Closest. Vueling/Iberia via Barcelona, 23 Dec (add bus). From Oviedo: €104 on 23 Dec, €108 on 21 Dec, €126 on 18 Dec, €134 on 28 Dec, €137 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min. No bus if she flies Oviedo.",
+                "note": "Closest. Cheapest flight is Bilbao 30 Dec €98 (add bus). 23 Dec Bilbao is €106 — no longer cheaper than Oviedo €104 even before the bus. From Oviedo: €104 on 23 Dec, €108 on 21 Dec, €126 on 18 Dec, €134 on 28 Dec, €137 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min. No bus if she flies Oviedo.",
             },
             {
                 "airport": "HAM",
@@ -385,6 +385,6 @@ def payload(gf) -> dict:
             "Santiago (SCQ) was not fully scanned; Ryanair from Santander/Santiago does not fly these German airports.",
             "Secondary airports Dortmund, Paderborn, Hahn, Weeze: no useful priced calendar days from Oviedo or Bilbao in this scrape.",
             "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€164 Bilbao–Bremen, €175 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
-            "Fares move; this is a 28 November 2026 snapshot. Recheck before you pay.",
+            "Fares move; this is a 29 November 2026 snapshot. Recheck before you pay.",
         ],
     }

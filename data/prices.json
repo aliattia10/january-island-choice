@@ -1,51 +1,17 @@
 {
-  "snapshot": "2026-11-28",
+  "snapshot": "2026-11-29",
   "hotels_checked": "2026-11-22",
   "rooms_checked": "2026-11-28",
-  "home_flights_checked": "2026-11-28",
+  "home_flights_checked": "2026-11-29",
   "usd_to_eur": 0.911,
   "ella_home": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "window_start": "2026-12-17",
     "window_end": "2027-01-04",
     "options": [
       {
-        "id": "home-19",
-        "rank": 1,
-        "origin": "BIO",
-        "destination": "HAJ",
-        "date": "2026-12-23",
-        "dates": [
-          "2026-12-23"
-        ],
-        "price_eur": 88,
-        "price_status": "known",
-        "airline": "Vueling, Iberia",
-        "stops": 1,
-        "via": "BCN",
-        "nonstop": false,
-        "duration": "10h25",
-        "times": "23:00–09:25+1",
-        "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-        "links": [
-          {
-            "date": "2026-12-23",
-            "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"
-          }
-        ],
-        "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
-        "bus": "Add a bus from Gijón: about €31–50 and 4.5–6 hours (ALSA + airport bus). Mid-December tickets not live-verified.",
-        "badges": [
-          "cheapest_haj"
-        ],
-        "note": "Lands at home. The flight looks cheaper than Oviedo–Hannover €104 until you add the bus (~€31–50), which usually makes Oviedo cheaper.",
-        "verified": true,
-        "fetch": true,
-        "adults": 1
-      },
-      {
         "id": "home-22",
-        "rank": 2,
+        "rank": 1,
         "origin": "BIO",
         "destination": "HAJ",
         "date": "2026-12-30",
@@ -69,15 +35,17 @@
         ],
         "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
         "bus": "Add a bus from Gijón: about €31–50 and 4.5–6 hours (ALSA + airport bus). Mid-December tickets not live-verified.",
-        "badges": [],
-        "note": "Lands at home. Plus the bus versus Oviedo–Hannover €137 that day may be close.",
+        "badges": [
+          "cheapest_haj"
+        ],
+        "note": "Lands at home. Cheapest flight into Hannover (30 Dec). Plus the bus versus Oviedo–Hannover €137 that day may be close. On 23 Dec, Oviedo €104 beats Bilbao €106 even before the bus.",
         "verified": true,
         "fetch": true,
         "adults": 1
       },
       {
         "id": "home-23",
-        "rank": 3,
+        "rank": 2,
         "origin": "OVD",
         "destination": "HAJ",
         "date": "2026-12-23",
@@ -105,6 +73,38 @@
           "haj_ovd"
         ],
         "note": "Closest landing — you arrive at Hannover. Best Oviedo fare that lands at home. No bus.",
+        "verified": true,
+        "fetch": true,
+        "adults": 1
+      },
+      {
+        "id": "home-19",
+        "rank": 3,
+        "origin": "BIO",
+        "destination": "HAJ",
+        "date": "2026-12-23",
+        "dates": [
+          "2026-12-23"
+        ],
+        "price_eur": 106,
+        "price_status": "known",
+        "airline": "Vueling, Iberia",
+        "stops": 1,
+        "via": "BCN",
+        "nonstop": false,
+        "duration": "10h25",
+        "times": "23:00–09:25+1",
+        "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+        "links": [
+          {
+            "date": "2026-12-23",
+            "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"
+          }
+        ],
+        "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
+        "bus": "Add a bus from Gijón: about €31–50 and 4.5–6 hours (ALSA + airport bus). Mid-December tickets not live-verified.",
+        "badges": [],
+        "note": "Lands at home. €106 is already more than Oviedo–Hannover €104 on the same day, and the bus (~€31–50) makes Bilbao worse.",
         "verified": true,
         "fetch": true,
         "adults": 1
@@ -1088,10 +1088,10 @@
       {
         "airport": "HAJ",
         "name": "Hannover",
-        "price_eur": 88,
+        "price_eur": 98,
         "from": "BIO",
         "verified": true,
-        "note": "Closest. Vueling/Iberia via Barcelona, 23 Dec (add bus). From Oviedo: €104 on 23 Dec, €108 on 21 Dec, €126 on 18 Dec, €134 on 28 Dec, €137 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min. No bus if she flies Oviedo."
+        "note": "Closest. Cheapest flight is Bilbao 30 Dec €98 (add bus). 23 Dec Bilbao is €106 — no longer cheaper than Oviedo €104 even before the bus. From Oviedo: €104 on 23 Dec, €108 on 21 Dec, €126 on 18 Dec, €134 on 28 Dec, €137 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min. No bus if she flies Oviedo."
       },
       {
         "airport": "HAM",
@@ -1147,7 +1147,7 @@
       "Santiago (SCQ) was not fully scanned; Ryanair from Santander/Santiago does not fly these German airports.",
       "Secondary airports Dortmund, Paderborn, Hahn, Weeze: no useful priced calendar days from Oviedo or Bilbao in this scrape.",
       "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€164 Bilbao–Bremen, €175 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
-      "Fares move; this is a 28 November 2026 snapshot. Recheck before you pay."
+      "Fares move; this is a 29 November 2026 snapshot. Recheck before you pay."
     ]
   },
   "flights": [

@@ -719,10 +719,10 @@ def build_prices() -> dict:
         pick_stay(plan, hlookup, airbnb_for_plan)
 
     data = {
-        "snapshot": "2026-11-28",
+        "snapshot": "2026-11-29",
         "hotels_checked": "2026-11-22",
         "rooms_checked": "2026-11-28",
-        "home_flights_checked": "2026-11-28",
+        "home_flights_checked": "2026-11-29",
         "usd_to_eur": USD_TO_EUR,
         "ella_home": ella_home_data.payload(gf),
         "flights": flights,
@@ -1365,7 +1365,7 @@ def home_section(data: dict) -> str:
         <div>
           <p class="kicker">Whenever you like</p>
           <h2>Ella’s flight home</h2>
-          <p>Stay in Asturias as long as you want — Ali is happy if you stay longer. This is separate from the city trip totals, so you can pick the day. Window 17 December 2026 – 4 January 2027. Home is near Hannover, so these options land at Hannover, Hamburg, Bremen, Düsseldorf or Cologne — Frankfurt is the backup. Amsterdam is too far. Prices checked <span data-bind="home_flights_checked">28 November 2026</span>, one adult, economy, one way, euros including taxes as Google Flights showed them. Nothing is booked.</p>
+          <p>Stay in Asturias as long as you want — Ali is happy if you stay longer. This is separate from the city trip totals, so you can pick the day. Window 17 December 2026 – 4 January 2027. Home is near Hannover, so these options land at Hannover, Hamburg, Bremen, Düsseldorf or Cologne — Frankfurt is the backup. Amsterdam is too far. Prices checked <span data-bind="home_flights_checked">29 November 2026</span>, one adult, economy, one way, euros including taxes as Google Flights showed them. Nothing is booked.</p>
           <p>There is <strong>no December nonstop from Oviedo</strong> to Hannover, Frankfurt, Hamburg or Düsseldorf. Lufthansa’s Oviedo–Frankfurt nonstop starts in March 2027. The one confirmed nonstop is Eurowings Bilbao → Düsseldorf.</p>
         </div>
       </header>
@@ -1375,7 +1375,7 @@ def home_section(data: dict) -> str:
         {home_pick_card(cheapest_ovd, "gold", "Cheapest from Oviedo")}
         {home_pick_card(cheapest, "gold", "Cheapest overall")}
       </div>
-      <p class="aside">Bilbao and Santander need a bus from Gijón. Bilbao about €31–50 and 4.5–6 hours; Santander about €20–23 and 3–4 hours. Those bus fares are recent published prices, <strong>not live-verified</strong> for the exact mid-December day — recheck before you book. The cheapest fare into Hannover itself is Bilbao → Hannover €88 on 23 December, but after the bus Oviedo → Hannover €104 is usually kinder.</p>
+      <p class="aside">Bilbao and Santander need a bus from Gijón. Bilbao about €31–50 and 4.5–6 hours; Santander about €20–23 and 3–4 hours. Those bus fares are recent published prices, <strong>not live-verified</strong> for the exact mid-December day — recheck before you book. The cheapest flight into Hannover itself is now Bilbao → Hannover €98 on 30 December. On 23 December the Bilbao fare is €106 — no longer cheaper than Oviedo → Hannover €104, even before the bus.</p>
       <h3 class="hotels-title">Options near Hannover</h3>
       <p class="fine">Sorted closest first: Hannover, Hamburg, Bremen, Düsseldorf, Cologne, then Frankfurt as a backup. Flight only. Add the bus for Bilbao and Santander. Book opens Google Flights for that day.</p>
       <div class="table-wrap">
@@ -1584,7 +1584,7 @@ def build_html(data: dict) -> str:
         <li><strong>Days in Asturias</strong> — at home, no hotel. Stay longer if you want.</li>
         <li><strong>You</strong> — fly home whenever you choose. See <a href="#ella-home">Ella’s flight home</a>. Not in the trip totals.</li>
       </ol>
-      <p class="aside">This page does not process payment. Flight snapshot <span data-bind="snapshot">28 November 2026</span>. Rooms checked <span data-bind="rooms_checked">28 November 2026</span>. Booking hotels last checked <span data-bind="hotels_checked">22 November 2026</span> — recheck live. Flights are economy, no checked bags. Recheck before you pay. Food, buses, transfers, tickets, bags and insurance are not included. Self-transfers are separate tickets.</p>
+      <p class="aside">This page does not process payment. Flight snapshot <span data-bind="snapshot">29 November 2026</span>. Rooms checked <span data-bind="rooms_checked">28 November 2026</span>. Booking hotels last checked <span data-bind="hotels_checked">22 November 2026</span> — recheck live. Flights are economy, no checked bags. Recheck before you pay. Food, buses, transfers, tickets, bags and insurance are not included. Self-transfers are separate tickets.</p>
     </div>
   </section>
 
@@ -1621,7 +1621,7 @@ def build_html(data: dict) -> str:
   <footer class="site-foot">
     <div class="container">
       <p>A private page for two people. Ella’s first name is on the buttons because Ali asked. No last names. Photographs are Wikimedia Commons files — credits in <a href="./photos/CREDITS.md">photos/CREDITS.md</a>.</p>
-      <p>Live at <a href="https://aliattia10.github.io/january-island-choice/">aliattia10.github.io/january-island-choice</a>. Flight snapshot <span data-bind="snapshot">28 November 2026</span>. Rooms checked <span data-bind="rooms_checked">28 November 2026</span>. Home flights checked <span data-bind="home_flights_checked">28 November 2026</span>.</p>
+      <p>Live at <a href="https://aliattia10.github.io/january-island-choice/">aliattia10.github.io/january-island-choice</a>. Flight snapshot <span data-bind="snapshot">29 November 2026</span>. Rooms checked <span data-bind="rooms_checked">28 November 2026</span>. Home flights checked <span data-bind="home_flights_checked">29 November 2026</span>.</p>
     </div>
   </footer>
   <script src="./app.js" defer></script>

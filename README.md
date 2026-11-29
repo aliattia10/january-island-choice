@@ -23,13 +23,13 @@ There is no December nonstop from Oviedo. Lufthansa’s direct starts in March 2
 
 Prices come from [`data/prices.json`](data/prices.json). Flight fares can be refreshed with [`scripts/update_prices.py`](scripts/update_prices.py) (`fast-flights`) and by the daily GitHub Action at 06:30 UTC, which stops after 14 December 2026. That script also refreshes `ella_home` options and the Oviedo date lists. Rebuild the page with [`scripts/_rebuild.py`](scripts/_rebuild.py).
 
-Flight snapshot is 28 November 2026. Economy, no checked bags. Inbound is one adult. The dest→OVD figure in the totals is for two adults.
+Flight snapshot is 29 November 2026. Economy, no checked bags. Inbound is one adult. The dest→OVD figure in the totals is for two adults.
 
 Rooms were checked 28 November 2026 on Airbnb (airbnb.es, EUR stay totals for 2 adults, fees included). Listings not found in that search keep the 27 November price and are labelled recheck live. Booking.com hotel euro prices were last checked 22 November 2026 and could not be re-verified on 28 November — the page labels them **recheck live**, but they still compete with Airbnb when choosing the cheapest stay. Nicer 3–4★ rooms from the Booking check came back in USD and stay out of euro totals. 1 USD ≈ 0.911 EUR (EUR/USD ~1.0975 on 27 November) is only for those USD cards.
 
 Google Hotels one-night lines are display only, not in the trip total.
 
-Home flights (`ella_home`) were checked 28 November 2026 on Google Flights (`home_flights_checked`). Near Hannover only: HAJ, HAM, BRE, DUS, CGN, plus FRA as a backup.
+Home flights (`ella_home`) were checked 29 November 2026 on Google Flights (`home_flights_checked`). Near Hannover only: HAJ, HAM, BRE, DUS, CGN, plus FRA as a backup. On 23 December, Bilbao → Hannover is €106, so Oviedo → Hannover €104 is cheaper even before the bus.
 
 **Cheapest complete trip** (city flights + room, no home flight): 1 night Palma €194. **Best value** per city is the cheapest full city stay (room + all three city flights).
 

@@ -1,4 +1,4 @@
-"""Confirmed Ella home-flight options from Google Flights, 29 Nov 2026.
+"""Confirmed Ella home-flight options from Google Flights, 30 Nov 2026.
 
 Do not invent airline, times, or prices. Calendar-only / unverified rows
 are labelled as such. gf() is passed in so generated extra-date URLs match
@@ -201,7 +201,7 @@ def payload(gf) -> dict:
             19, "BIO", "HAJ", ["2026-12-23"], 106, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Lands at home. €106 is already more than Oviedo–Hannover €104 on the same day, and the bus (~€31–50) makes Bilbao worse.",
+            note="Lands at home. €106 is already more than Oviedo–Hannover €87 on the same day, and the bus (~€31–50) makes Bilbao worse.",
         ),
         opt(
             20, "OVD", "FRA", ["2026-12-17"], 91, "Air Europa", 1, "MAD",
@@ -216,18 +216,17 @@ def payload(gf) -> dict:
             note="Short connection, close to home; almost matches 17 December Frankfurt €91.",
         ),
         opt(
-            22, "BIO", "HAJ", ["2026-12-30"], 98, "Vueling, Iberia", 1, "BCN",
+            22, "BIO", "HAJ", ["2026-12-30"], 89, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            badges=["cheapest_haj"],
-            note="Lands at home. Cheapest flight into Hannover (30 Dec). Plus the bus versus Oviedo–Hannover €137 that day may be close. On 23 Dec, Oviedo €104 beats Bilbao €106 even before the bus.",
+            note="Lands at home. Plus the bus versus Oviedo–Hannover €137 that day may be close. Oviedo €87 on 23 December is cheaper into Hannover and needs no bus.",
         ),
         opt(
-            23, "OVD", "HAJ", ["2026-12-23"], 104, "Vueling", 1, "BCN",
+            23, "OVD", "HAJ", ["2026-12-23"], 87, "Vueling", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            badges=["haj_ovd"],
-            note="Closest landing — you arrive at Hannover. Best Oviedo fare that lands at home. No bus.",
+            badges=["haj_ovd", "cheapest_haj"],
+            note="Closest landing — you arrive at Hannover. Cheapest into Hannover. No bus.",
         ),
         opt(
             24, "OVD", "HAJ", ["2026-12-18"], 126, "Vueling, Iberia", 1, "BCN",
@@ -296,7 +295,7 @@ def payload(gf) -> dict:
     for date, price, airline in [
         ("2026-12-18", 126, "Vueling, Iberia"),
         ("2026-12-21", 108, "Vueling"),
-        ("2026-12-23", 104, "Vueling"),
+        ("2026-12-23", 87, "Vueling"),
         ("2026-12-28", 134, "Vueling"),
         ("2026-12-30", 137, "Vueling"),
     ]:
@@ -316,7 +315,7 @@ def payload(gf) -> dict:
         row["rank"] = i
 
     return {
-        "checked": "2026-11-29",
+        "checked": "2026-11-30",
         "window_start": "2026-12-17",
         "window_end": "2027-01-04",
         "options": options,
@@ -326,10 +325,10 @@ def payload(gf) -> dict:
             {
                 "airport": "HAJ",
                 "name": "Hannover",
-                "price_eur": 98,
-                "from": "BIO",
+                "price_eur": 87,
+                "from": "OVD",
                 "verified": True,
-                "note": "Closest. Cheapest flight is Bilbao 30 Dec €98 (add bus). 23 Dec Bilbao is €106 — no longer cheaper than Oviedo €104 even before the bus. From Oviedo: €104 on 23 Dec, €108 on 21 Dec, €126 on 18 Dec, €134 on 28 Dec, €137 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min. No bus if she flies Oviedo.",
+                "note": "Closest. Cheapest into Hannover is Oviedo 23 Dec €87 — no bus. 30 Dec Bilbao is €89 (add bus). 23 Dec Bilbao is €106. From Oviedo: €87 on 23 Dec, €108 on 21 Dec, €126 on 18 Dec, €134 on 28 Dec, €137 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min.",
             },
             {
                 "airport": "HAM",
@@ -379,12 +378,12 @@ def payload(gf) -> dict:
         "gaps": [
             "Only airports about 2.5 hours or less from Hannover are listed, plus Frankfurt as a backup. Amsterdam, Berlin and Eindhoven are too far, so they are not options here.",
             "No December nonstop from Oviedo to Hannover, Frankfurt, Hamburg or Düsseldorf. Lufthansa’s Oviedo–Frankfurt nonstop starts March 2027. The one confirmed nonstop is Eurowings Bilbao–Düsseldorf.",
-            "Oviedo–Hannover 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops) now loaded — not useful next to €104 on 23 Dec. 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). 2–3 January still Google Oops.",
+            "Oviedo–Hannover 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops) now loaded — not useful next to €87 on 23 Dec. 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). 2–3 January still Google Oops.",
             "Bilbao–Frankfurt December calendar was incomplete (only 1–4 January priced, from €127) and is not a recommendation.",
             "Santander–Bremen calendar failed; Santander–Düsseldorf looked expensive where priced. Santander–Hannover calendar from €203, incomplete.",
             "Santiago (SCQ) was not fully scanned; Ryanair from Santander/Santiago does not fly these German airports.",
             "Secondary airports Dortmund, Paderborn, Hahn, Weeze: no useful priced calendar days from Oviedo or Bilbao in this scrape.",
             "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€164 Bilbao–Bremen, €175 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
-            "Fares move; this is a 29 November 2026 snapshot. Recheck before you pay.",
+            "Fares move; this is a 30 November 2026 snapshot. Recheck before you pay.",
         ],
     }

@@ -1,4 +1,4 @@
-"""Confirmed Ella home-flight options from Google Flights, 1 Dec 2026.
+"""Confirmed Ella home-flight options from Google Flights, 2 Dec 2026.
 
 Do not invent airline, times, or prices. Calendar-only / unverified rows
 are labelled as such. gf() is passed in so generated extra-date URLs match
@@ -108,150 +108,160 @@ def cal_row(origin: str, dest: str, date: str, price: int, airline: str, gf_fn, 
 def payload(gf) -> dict:
     options = [
         opt(
-            1, "BIO", "DUS", ["2026-12-21"], 50, "Eurowings", 0, "",
+            1, "BIO", "DUS", ["2026-12-21"], 60, "Eurowings", 0, "",
             "1h55", "15:40–17:35",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDQklPcgcIARIDRFVTQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             badges=["cheapest", "nonstop"],
             note="The only confirmed nonstop. Flight-only beats Oviedo; after the bus the door-to-airport total is usually higher than flying from Oviedo, but the hop itself is a short afternoon.",
         ),
         opt(
-            4, "OVD", "DUS", ["2026-12-24"], 59, "Air Europa", 1, "MAD",
-            "7h10", "10:35–17:45",
+            4, "OVD", "DUS", ["2026-12-24"], 68, "Air Europa", 1, "MAD",
+            "12h30", "21:05–09:35+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRFVTQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            badges=["cheapest_ovd"],
-            note="Cheapest from Oviedo that still lands near Hannover. Daytime 24 Dec 10:35–17:45. Same €59 overnight on 17, 21, 27 and 29 Dec. Hamburg €60 on 24 Dec (overnight, lands 10:35, about 1h15 by train) is almost as cheap and closer.",
+            note="Overnight 24 Dec 21:05–09:35+1. The daytime Air Europa 10:35–17:45 is €76; Vueling 23:00 is €72. Hamburg €64 on 24 Dec (overnight) is cheaper from Oviedo.",
         ),
         opt(
-            5, "OVD", "DUS", ["2026-12-17", "2026-12-21", "2026-12-27", "2026-12-29"], 59, "Air Europa", 1, "MAD",
+            5, "OVD", "DUS", ["2026-12-17"], 76, "Air Europa", 1, "MAD",
             "12h30", "21:05–09:35+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE3agcIARIDT1ZEcgcIARIDRFVTQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+            note="Overnight 17 Dec. 21, 27 and 29 Dec are €68 on the same overnight hop.",
+        ),
+        opt(
+            9, "OVD", "DUS", ["2026-12-21", "2026-12-27", "2026-12-29"], 68, "Air Europa", 1, "MAD",
+            "12h30", "21:05–09:35+1",
+            "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDT1ZEcgcIARIDRFVTQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             extra_links=[
-                {"date": "2026-12-21", "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDT1ZEcgcIARIDRFVTQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"},
                 {"date": "2026-12-27", "gf_url": gf("2026-12-27", "OVD", "DUS", 1)},
                 {"date": "2026-12-29", "gf_url": gf("2026-12-29", "OVD", "DUS", 1)},
             ],
-            note="Overnight €59 on 17, 21, 27 and 29 December. Beats 17 Dec Frankfurt €91 and 21 Dec Frankfurt €71.",
+            note="Overnight €68 on 21, 27 and 29 December. 17 Dec is €76. Beats 21 Dec Frankfurt €91.",
+            primary="2026-12-21",
         ),
         opt(
-            6, "OVD", "HAM", ["2026-12-24"], 60, "Vueling, Iberia", 1, "BCN",
+            6, "OVD", "HAM", ["2026-12-24"], 64, "Vueling", 1, "BCN",
             "11h35", "23:00–10:35+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDSEFNQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            badges=["ham_ovd"],
-            note="Almost as cheap as Oviedo–Düsseldorf €59, and closer to home. Overnight 24 Dec, lands 10:35, then ICE about 1h15.",
+            badges=["cheapest_ovd", "ham_ovd"],
+            note="Cheapest from Oviedo. Overnight 24 Dec, lands 10:35, then ICE about 1h15. The next option that day, 14:55 Vueling, is €120.",
         ),
         opt(
-            7, "BIO", "DUS", ["2026-12-17", "2026-12-24", "2026-12-28"], 60, "Air Europa", 1, "MAD",
-            "9h15–12h30", "08:30–17:45 (24 Dec) or 21:05–09:35+1",
+            7, "BIO", "DUS", ["2026-12-24"], 77, "Air Europa", 1, "MAD",
+            "9h15", "08:30–17:45",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDQklPcgcIARIDRFVTQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+            note="Add the bus. 17 and 28 Dec overnight are €69; 24 Dec daytime is €77.",
+        ),
+        opt(
+            10, "BIO", "DUS", ["2026-12-17", "2026-12-28"], 69, "Air Europa", 1, "MAD",
+            "12h30", "21:05–09:35+1",
+            gf("2026-12-17", "BIO", "DUS", 1),
             extra_links=[
-                {"date": "2026-12-17", "gf_url": gf("2026-12-17", "BIO", "DUS", 1)},
                 {"date": "2026-12-28", "gf_url": gf("2026-12-28", "BIO", "DUS", 1)},
             ],
-            note="Add the bus; usually worse than Oviedo–Düsseldorf €59.",
-            primary="2026-12-24",
+            note="Add the bus. Overnight 21:05–09:35+1. On 28 Dec the Eurowings nonstop 15:40 is €75.",
+            primary="2026-12-17",
         ),
         opt(
             8, "OVD", "FRA", [
-                "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27",
+                "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27",
                 "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31",
-            ], 62, "Air Europa", 1, "MAD",
+            ], 71, "Air Europa", 1, "MAD",
             "7h20 or 12h40", "10:35–17:55 or 21:05–09:45+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             extra_links=[
                 {"date": d, "gf_url": gf(d, "OVD", "FRA", 1)}
                 for d in [
-                    "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27",
+                    "2026-12-23", "2026-12-26", "2026-12-27",
                     "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31",
                 ]
             ],
-            note="Backup option. Cheapest confirmed Oviedo–Frankfurt in this window. Morning 7h20 on several dates (24–26, 28, 29, 31 December).",
+            note="Backup option. Cheapest confirmed Oviedo–Frankfurt in this window (€71). 25 Dec is €91. Morning 7h20 on several dates (24, 29, 31 December).",
             primary="2026-12-24",
         ),
         opt(
-            13, "OVD", "FRA", ["2026-12-21"], 71, "Iberia", 1, "MAD",
-            "9h15", "13:20–22:35",
+            13, "OVD", "FRA", ["2026-12-21"], 91, "Air Europa", 1, "MAD",
+            "7h20", "10:35–17:55",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             note="Mid-window Frankfurt alternative.",
         ),
         opt(
             14, "SDR", "FRA", ["2026-12-28"], 126, "Iberia", 1, "",
-            "4h55", "06:30–11:25",
+            "12h30", "10:05–22:35",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI4agcIARIDU0RScgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="The €71 fare is gone; the cheaper 10:05 itinerary was not seen. Plus the bus ~€20–23; worse than Oviedo–Frankfurt €62 that day.",
+            note="Iberia, 1 stop, 10:05–22:35. Plus the bus ~€20–23; worse than Oviedo–Frankfurt €71 that day.",
         ),
         opt(
-            16, "SDR", "HAM", ["2026-12-19"], 78, "Vueling, Iberia", 1, "BCN",
+            16, "SDR", "HAM", ["2026-12-19"], 84, "Vueling, Iberia", 1, "BCN",
             "16h00", "18:00–10:00+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDU0RScgcIARIDSEFNQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             note="Plus the bus; long layover. Oviedo options are usually better.",
         ),
         opt(
-            17, "BIO", "HAM", ["2026-12-19"], 78, "Vueling, Iberia", 1, "BCN",
+            17, "BIO", "HAM", ["2026-12-19"], 97, "Vueling, Iberia", 1, "BCN",
             "14h20", "19:40–10:00+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDQklPcgcIARIDSEFNQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             note="Plus the bus; long layover.",
         ),
         opt(
-            18, "OVD", "HAM", ["2026-12-20"], 64, "Vueling, Iberia", 1, "BCN",
+            18, "OVD", "HAM", ["2026-12-20"], 74, "Vueling, Iberia", 1, "BCN",
             "11h35", "23:00–10:35+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIwagcIARIDT1ZEcgcIARIDSEFNQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Beats same-day Frankfurt €116.",
+            note="Beats same-day Frankfurt €98.",
         ),
         opt(
-            19, "BIO", "HAJ", ["2026-12-23"], 106, "Vueling, Iberia", 1, "BCN",
+            19, "BIO", "HAJ", ["2026-12-23"], 116, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Lands at home. The flight looks cheaper than Oviedo–Hannover €116 on the same day until you add the bus (~€31–50). Oviedo 21 December €108 needs no bus.",
+            note="Lands at home. Same flight price as Oviedo–Hannover €116 on the same day until you add the bus (~€31–50). Oviedo 23 December €116 needs no bus.",
         ),
         opt(
-            20, "OVD", "FRA", ["2026-12-17"], 91, "Air Europa", 1, "MAD",
+            20, "OVD", "FRA", ["2026-12-17"], 141, "Air Europa", 1, "MAD",
             "7h20", "10:35–17:55",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE3agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Older site baseline day — Düsseldorf €59 is kinder on this date.",
+            note="Düsseldorf €76 overnight is kinder on this date.",
         ),
         opt(
-            21, "OVD", "HAM", ["2026-12-17"], 93, "Vueling, Iberia", 1, "BCN",
+            21, "OVD", "HAM", ["2026-12-17"], 86, "Vueling, Iberia", 1, "BCN",
             "5h20", "14:55–20:15",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE3agcIARIDT1ZEcgcIARIDSEFNQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Short connection, close to home; almost matches 17 December Frankfurt €91.",
+            note="Short connection, close to home; beats 17 December Frankfurt €141.",
         ),
         opt(
-            22, "BIO", "HAJ", ["2026-12-30"], 89, "Vueling, Iberia", 1, "BCN",
+            22, "BIO", "HAJ", ["2026-12-30"], 110, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQklPcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             badges=["cheapest_haj"],
-            note="Lands at home. Cheapest flight into Hannover (30 Dec). Plus the bus versus Oviedo–Hannover €137 that day may be close. From Oviedo, 21 December €108 is the better no-bus option.",
+            note="Lands at home. Cheapest flight into Hannover (30 Dec). Plus the bus versus Oviedo–Hannover €150 that day. From Oviedo, 23 December €116 is the better no-bus option.",
         ),
         opt(
             23, "OVD", "HAJ", ["2026-12-23"], 116, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Lands at home, no bus. 21 December Oviedo €108 is cheaper. Bilbao 30 December €89 is the cheapest into Hannover before the bus.",
+            badges=["haj_ovd"],
+            note="Lands at home, no bus. Cheapest Oviedo fare that lands at home. 21 December Oviedo is €148. Bilbao 30 December €110 is the cheapest into Hannover before the bus.",
         ),
         opt(
-            24, "OVD", "HAJ", ["2026-12-18"], 126, "Vueling, Iberia", 1, "BCN",
+            24, "OVD", "HAJ", ["2026-12-18"], 140, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             note="18 December lands at home. Same-day Frankfurt is €141.",
         ),
         opt(
-            27, "OVD", "HAJ", ["2026-12-21"], 108, "Vueling", 1, "BCN",
+            27, "OVD", "HAJ", ["2026-12-21"], 148, "Vueling, Iberia", 1, "BCN",
             "10h25", "23:00–09:25+1",
             gf("2026-12-21", "OVD", "HAJ", 1),
-            badges=["haj_ovd"],
-            note="Closest landing from Oviedo at this price — you arrive at Hannover. Best Oviedo fare that lands at home. No bus. Cheaper than 23 December €116.",
+            note="Lands at home, no bus. 23 December Oviedo €116 is cheaper.",
         ),
         opt(
-            25, "OVD", "HAJ", ["2026-12-30"], 137, "Vueling", 1, "BCN",
+            25, "OVD", "HAJ", ["2026-12-30"], 150, "Vueling", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Above Frankfurt €62 that day; lands at home.",
+            note="Above Frankfurt €71 that day; lands at home.",
         ),
         opt(
             26, "OVD", "HAJ", ["2026-12-28"], 134, "Vueling", 1, "BCN",
             "10h25", "23:00–09:25+1",
             "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI4agcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-            note="Above Frankfurt €62; lands at home.",
+            note="Above Frankfurt €71; lands at home.",
         ),
         opt(
             2, "BIO", "BRE", ["2026-12-22"], 164, "KLM", 1, "",
@@ -260,8 +270,8 @@ def payload(gf) -> dict:
             note="Cheapest verified Bremen fare. Plus the bus. Still much worse than Hamburg or Düsseldorf.",
         ),
         opt(
-            3, "BIO", "CGN", ["2026-12-18"], 175, "Eurowings", 1, "",
-            "4h30", "10:05–14:35",
+            3, "BIO", "CGN", ["2026-12-18"], 235, "Lufthansa", 1, "",
+            "4h55", "07:30–12:25",
             gf("2026-12-18", "BIO", "CGN", 1),
             note="Cheapest verified Cologne fare. Plus the bus. Still much worse than Hamburg or Düsseldorf.",
         ),
@@ -274,15 +284,22 @@ def payload(gf) -> dict:
     }
     ovd_fra = []
     fra_days = [
-        ("2026-12-17", 91, "Air Europa"),
+        ("2026-12-17", 141, "Air Europa"),
         ("2026-12-18", 141, "Air Europa"),
-        ("2026-12-19", 141, "Air Europa"),
-        ("2026-12-20", 116, "Air Europa"),
-        ("2026-12-21", 71, "Iberia"),
-        ("2026-12-22", 116, "Air Europa"),
+        ("2026-12-19", 116, "Air Europa"),
+        ("2026-12-20", 98, "Air Europa"),
+        ("2026-12-21", 91, "Air Europa"),
+        ("2026-12-22", 141, "Air Europa"),
+        ("2026-12-23", 71, "Air Europa"),
+        ("2026-12-24", 71, "Air Europa"),
+        ("2026-12-25", 91, "Air Europa"),
+        ("2026-12-26", 71, "Air Europa"),
+        ("2026-12-27", 71, "Air Europa"),
+        ("2026-12-28", 71, "Air Europa"),
+        ("2026-12-29", 71, "Air Europa"),
+        ("2026-12-30", 71, "Air Europa"),
+        ("2026-12-31", 71, "Air Europa"),
     ]
-    for d in [f"2026-12-{n:02d}" for n in range(23, 32)]:
-        fra_days.append((d, 62, "Air Europa"))
     for date, price, airline in fra_days:
         ovd_fra.append(cal_row("OVD", "FRA", date, price, airline, gf, fra_given.get(date)))
 
@@ -294,11 +311,11 @@ def payload(gf) -> dict:
     }
     ovd_haj = []
     for date, price, airline in [
-        ("2026-12-18", 126, "Vueling, Iberia"),
-        ("2026-12-21", 108, "Vueling"),
+        ("2026-12-18", 140, "Vueling, Iberia"),
+        ("2026-12-21", 148, "Vueling, Iberia"),
         ("2026-12-23", 116, "Vueling, Iberia"),
         ("2026-12-28", 134, "Vueling"),
-        ("2026-12-30", 137, "Vueling"),
+        ("2026-12-30", 150, "Vueling"),
     ]:
         ovd_haj.append(cal_row("OVD", "HAJ", date, price, airline, gf, haj_given.get(date)))
 
@@ -316,7 +333,7 @@ def payload(gf) -> dict:
         row["rank"] = i
 
     return {
-        "checked": "2026-12-01",
+        "checked": "2026-12-02",
         "window_start": "2026-12-17",
         "window_end": "2027-01-04",
         "options": options,
@@ -326,18 +343,34 @@ def payload(gf) -> dict:
             {
                 "airport": "HAJ",
                 "name": "Hannover",
-                "price_eur": 89,
+                "price_eur": 110,
                 "from": "BIO",
                 "verified": True,
-                "note": "Closest. Cheapest flight is Bilbao 30 Dec €89 (add bus). Best from Oviedo is 21 Dec €108 — no bus. 23 Dec Oviedo is €116. 23 Dec Bilbao is €106. From Oviedo: €108 on 21 Dec, €116 on 23 Dec, €126 on 18 Dec, €134 on 28 Dec, €137 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min.",
+                "note": "Closest. Cheapest flight is Bilbao 30 Dec €110 (add bus). Best from Oviedo is 23 Dec €116 — no bus. 21 Dec Oviedo is €148. 23 Dec Bilbao is €116. From Oviedo: €116 on 23 Dec, €134 on 28 Dec, €140 on 18 Dec, €148 on 21 Dec, €150 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min.",
             },
             {
                 "airport": "HAM",
                 "name": "Hamburg",
-                "price_eur": 60,
+                "price_eur": 64,
                 "from": "OVD",
                 "verified": True,
-                "note": "Vueling/Iberia via Barcelona, 24 Dec 23:00–10:35+1. Also €64 on 20 Dec, €93 on 17 Dec (short 5h20). ICE about 1h15 after S-Bahn.",
+                "note": "Vueling via Barcelona, 24 Dec 23:00–10:35+1. Also €74 on 20 Dec, €86 on 17 Dec (short 5h20). The next option on 24 Dec, 14:55 Vueling, is €120. ICE about 1h15 after S-Bahn.",
+            },
+            {
+                "airport": "DUS",
+                "name": "Düsseldorf",
+                "price_eur": 60,
+                "from": "BIO",
+                "verified": True,
+                "note": "Eurowings nonstop, 21 Dec 15:40–17:35 (add bus). From Oviedo: €68 overnight 21:05–09:35+1 on 21, 24, 27 and 29 Dec; 17 Dec overnight is €76. ICE about 2h25.",
+            },
+            {
+                "airport": "FRA",
+                "name": "Frankfurt",
+                "price_eur": 71,
+                "from": "OVD",
+                "verified": True,
+                "note": "Backup. Air Europa via Madrid, 23–24 and 26–31 Dec €71. 17–18 Dec €141, 19 Dec €116, 20 Dec €98, 21 Dec €91, 22 Dec €141, 25 Dec €91. ICE about 2h20 from Flughafen Fernbahnhof.",
             },
             {
                 "airport": "BRE",
@@ -348,28 +381,12 @@ def payload(gf) -> dict:
                 "note": "KLM, 1 stop, 22 Dec 11:55–17:50, 5h55 (add bus). From Oviedo: €210 on 24 Dec (Air Europa+KLM, 2 stops Madrid+Amsterdam), €287 on 21 Dec. Still much worse than Hamburg or Düsseldorf.",
             },
             {
-                "airport": "DUS",
-                "name": "Düsseldorf",
-                "price_eur": 50,
-                "from": "BIO",
-                "verified": True,
-                "note": "Eurowings nonstop, 21 Dec 15:40–17:35. From Oviedo: €59 several dates (best 24 Dec 10:35–17:45). ICE about 2h25.",
-            },
-            {
                 "airport": "CGN",
                 "name": "Cologne",
-                "price_eur": 175,
+                "price_eur": 235,
                 "from": "BIO",
                 "verified": True,
-                "note": "Eurowings, 1 stop, 18 Dec 10:05–14:35, 4h30 (add bus). From Oviedo: €361 on 24 Dec, €676 on 21 Dec. Still much worse than Hamburg or Düsseldorf. ICE about 2h33.",
-            },
-            {
-                "airport": "FRA",
-                "name": "Frankfurt",
-                "price_eur": 62,
-                "from": "OVD",
-                "verified": True,
-                "note": "Backup. Air Europa via Madrid, 23–31 Dec €62 (7h20 morning on several dates). 17 Dec €91, 18–19 Dec €141, 20 Dec €116, 21 Dec €71 Iberia, 22 Dec €116. ICE about 2h20 from Flughafen Fernbahnhof.",
+                "note": "Lufthansa, 1 stop, 18 Dec 07:30–12:25, 4h55 (add bus). From Oviedo: €361 on 24 Dec, €676 on 21 Dec. Still much worse than Hamburg or Düsseldorf. ICE about 2h33.",
             },
         ],
         "buses": {
@@ -379,12 +396,12 @@ def payload(gf) -> dict:
         "gaps": [
             "Only airports about 2.5 hours or less from Hannover are listed, plus Frankfurt as a backup. Amsterdam, Berlin and Eindhoven are too far, so they are not options here.",
             "No December nonstop from Oviedo to Hannover, Frankfurt, Hamburg or Düsseldorf. Lufthansa’s Oviedo–Frankfurt nonstop starts March 2027. The one confirmed nonstop is Eurowings Bilbao–Düsseldorf.",
-            "Oviedo–Hannover 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops) now loaded — not useful next to €108 on 21 Dec. 23 Dec is €116. 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). 2–3 January still Google Oops.",
+            "Oviedo–Hannover 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops) now loaded — not useful next to €116 on 23 Dec. 21 Dec is €148. 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). 2–3 January still Google Oops.",
             "Bilbao–Frankfurt December calendar was incomplete (only 1–4 January priced, from €127) and is not a recommendation.",
             "Santander–Bremen calendar failed; Santander–Düsseldorf looked expensive where priced. Santander–Hannover calendar from €203, incomplete.",
             "Santiago (SCQ) was not fully scanned; Ryanair from Santander/Santiago does not fly these German airports.",
             "Secondary airports Dortmund, Paderborn, Hahn, Weeze: no useful priced calendar days from Oviedo or Bilbao in this scrape.",
-            "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€164 Bilbao–Bremen, €175 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
-            "Fares move; this is a 1 December 2026 snapshot. Recheck before you pay.",
+            "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€164 Bilbao–Bremen, €235 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
+            "Fares move; this is a 2 December 2026 snapshot. Recheck before you pay.",
         ],
     }

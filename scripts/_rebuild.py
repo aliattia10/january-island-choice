@@ -297,7 +297,7 @@ def airbnb(
         ),
         "booking_url": url,
         "airbnb_url": url,
-        "checked": "2026-11-28",
+        "checked": "2026-12-02",
         "recheck_live": False,
         "private": True,
     }
@@ -409,44 +409,46 @@ def plan_totals(plan, flights, hotels):
 
 def build_prices() -> dict:
     flights = [
-        flight("haj-pmi-14", "HAJ", "PMI", "2026-12-14", "Eurowings", "07:55", "nonstop, 07:55–10:25, 2h 30m", 1, True, True, 64, arrive="10:25", duration="2h 30m"),
-        flight("ovd-pmi-14", "OVD", "PMI", "2026-12-14", "Vueling, Iberia", "08:50", "nonstop, 08:50–10:25, 1h 35m", 1, True, True, 26, arrive="10:25", duration="1h 35m"),
-        flight("pmi-ovd-17", "PMI", "OVD", "2026-12-17", "Vueling", "08:00", "pair for 2 adults", 2, False, True, 86),
-        flight("pmi-ovd-21", "PMI", "OVD", "2026-12-21", "Vueling", "06:30", "pair for 2 adults", 2, False, True, 94),
-        flight("haj-lpa-16", "HAJ", "LPA", "2026-12-16", "Eurowings", "12:50", "nonstop", 1, True, True, 72),
-        flight("ovd-lpa-16", "OVD", "LPA", "2026-12-16", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:05, 7h 30m", 1, False, True, 62, arrive="17:05", duration="7h 30m"),
-        flight("ovd-lpa-16-binter", "OVD", "LPA", "2026-12-16", "Binter", "", "nonstop alternative, not used in totals", 1, True, True, 186),
-        flight("lpa-ovd-19", "LPA", "OVD", "2026-12-19", "Volotea", "18:45", "pair for 2 adults", 2, False, True, 124),
-        flight("haj-lpa-15", "HAJ", "LPA", "2026-12-15", "Vueling, Iberia", "10:10", "1 stop via Barcelona, 10:10–22:35, 13h 25m. TUI fly nonstop no longer shown.", 1, False, True, 130, arrive="22:35", duration="13h 25m"),
-        flight("ovd-lpa-15", "OVD", "LPA", "2026-12-15", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:05, 7h 30m", 1, False, True, 62, arrive="17:05", duration="7h 30m"),
+        flight("haj-pmi-14", "HAJ", "PMI", "2026-12-14", "Eurowings", "07:55", "nonstop, 07:55–10:25, 2h 30m", 1, True, True, 80, arrive="10:25", duration="2h 30m"),
+        flight("ovd-pmi-14", "OVD", "PMI", "2026-12-14", "Vueling, Iberia", "08:50", "nonstop, 08:50–10:25, 1h 35m", 1, True, True, 31, arrive="10:25", duration="1h 35m"),
+        flight("pmi-ovd-17", "PMI", "OVD", "2026-12-17", "Vueling", "08:00", "pair for 2 adults, nonstop, 08:00", 2, True, True, 86),
+        flight("pmi-ovd-21", "PMI", "OVD", "2026-12-21", "Air Europa", "21:10", "pair for 2 adults, 1 stop via Madrid, 21:10–09:45+1, 12h 35m. Cheapest overnight; Vueling nonstop 06:30 is 124 for two.", 2, False, True, 106, arrive="09:45+1", duration="12h 35m"),
+        flight("haj-lpa-16", "HAJ", "LPA", "2026-12-16", "Eurowings", "12:50", "nonstop, 12:50–16:50, 5h 00m", 1, True, True, 120, arrive="16:50", duration="5h 00m"),
+        flight("ovd-lpa-16", "OVD", "LPA", "2026-12-16", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:05, 7h 30m", 1, False, True, 76, arrive="17:05", duration="7h 30m"),
+        flight("ovd-lpa-16-binter", "OVD", "LPA", "2026-12-16", "Binter", "19:05", "nonstop alternative, 19:05, not used in totals", 1, True, True, 211),
+        flight("lpa-ovd-19", "LPA", "OVD", "2026-12-19", "Volotea", "18:45", "pair for 2 adults, nonstop, 18:45–22:40, 2h 55m", 2, True, True, 144, arrive="22:40", duration="2h 55m"),
+        flight("haj-lpa-15", "HAJ", "LPA", "2026-12-15", "Vueling, Iberia", "10:10", "1 stop via Barcelona, 10:10–22:35, 13h 25m. TUI fly nonstop no longer shown.", 1, False, True, 154, arrive="22:35", duration="13h 25m"),
+        flight("ovd-lpa-15", "OVD", "LPA", "2026-12-15", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:05, 7h 30m", 1, False, True, 76, arrive="17:05", duration="7h 30m"),
         flight("lpa-ovd-22", "LPA", "OVD", "2026-12-22", "Volotea", "09:25", "pair for 2 adults, nonstop, 09:25–13:20, 2h 55m", 2, True, True, 91, arrive="13:20", duration="2h 55m"),
-        flight("haj-agp-15", "HAJ", "AGP", "2026-12-15", "Air France", "07:20", "1 stop via CDG, 07:20–23:30, 16h 10m", 1, False, True, 109, arrive="23:30", duration="16h 10m"),
-        flight("ovd-agp-15", "OVD", "AGP", "2026-12-15", "Volotea", "15:35", "nonstop, 15:35–17:10, 1h 35m", 1, True, True, 45, arrive="17:10", duration="1h 35m"),
-        flight("agp-ovd-18", "AGP", "OVD", "2026-12-18", "Air Europa", "06:20", "pair for 2 adults, 1 stop via Madrid, 06:20–09:45, 3h 25m", 2, False, True, 125, arrive="09:45", duration="3h 25m"),
-        flight("haj-agp-18", "HAJ", "AGP", "2026-12-18", "Eurowings", "07:10", "nonstop, 07:10–10:40, 3h 30m", 1, True, True, 130, arrive="10:40", duration="3h 30m"),
-        flight("ovd-agp-18", "OVD", "AGP", "2026-12-18", "Volotea", "", "", 1, False, True, 28),
-        flight("agp-ovd-25", "AGP", "OVD", "2026-12-25", "Volotea", "", "pair for 2 adults", 2, False, True, 77),
-        flight("haj-bcn-15", "HAJ", "BCN", "2026-12-15", "Vueling, Iberia", "10:10", "nonstop, 10:10–12:40, 2h 30m", 1, True, True, 71, arrive="12:40", duration="2h 30m"),
-        flight("ovd-bcn-15", "OVD", "BCN", "2026-12-15", "Vueling, Iberia", "20:55", "nonstop, 20:55–22:30, 1h 35m", 1, True, True, 38, arrive="22:30", duration="1h 35m"),
-        flight("bcn-ovd-18", "BCN", "OVD", "2026-12-18", "Air Europa", "05:45", "pair for 2 adults, 1 stop via Madrid, 05:45–09:45, 4h 00m", 2, False, True, 147, arrive="09:45", duration="4h 00m"),
-        flight("bcn-ovd-22", "BCN", "OVD", "2026-12-22", "Air Europa", "05:45", "pair for 2 adults, 1 stop via Madrid, 05:45–09:45, 4h 00m", 2, False, True, 147, arrive="09:45", duration="4h 00m"),
-        flight("ovd-fra-19", "OVD", "FRA", "2026-12-19", "Air Europa", "21:05", "1 stop via Madrid, 21:05–09:45+1, 12h 40m. Not in trip totals — see Ella’s flight home.", 1, False, True, 141, arrive="09:45+1", duration="12h 40m"),
-        flight("ovd-fra-20", "OVD", "FRA", "2026-12-20", "Air Europa", "", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 116),
-        flight("ovd-fra-21", "OVD", "FRA", "2026-12-21", "Iberia", "13:20", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 71),
-        flight("ovd-fra-23", "OVD", "FRA", "2026-12-23", "Air Europa", "", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 62),
-        flight("ovd-fra-24", "OVD", "FRA", "2026-12-24", "Air Europa", "10:35", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 62),
-        flight("ovd-fra-27", "OVD", "FRA", "2026-12-27", "Air Europa", "", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 62),
-        flight("ovd-fra-17", "OVD", "FRA", "2026-12-17", "Air Europa", "10:35", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 91),
+        flight("haj-agp-15", "HAJ", "AGP", "2026-12-15", "Vueling, Iberia", "10:10", "1 stop via Barcelona, 10:10–23:35, 13h 25m", 1, False, True, 191, arrive="23:35", duration="13h 25m"),
+        flight("ovd-agp-15", "OVD", "AGP", "2026-12-15", "Volotea", "15:35", "nonstop, 15:35–17:10, 1h 35m", 1, True, True, 42, arrive="17:10", duration="1h 35m"),
+        flight("agp-ovd-18", "AGP", "OVD", "2026-12-18", "Volotea", "13:20", "pair for 2 adults, nonstop, 13:20–15:00, 1h 40m", 2, True, True, 144, arrive="15:00", duration="1h 40m"),
+        flight("haj-agp-18", "HAJ", "AGP", "2026-12-18", "Eurowings", "07:10", "nonstop, 07:10–10:40, 3h 30m", 1, True, True, 115, arrive="10:40", duration="3h 30m"),
+        flight("ovd-agp-18", "OVD", "AGP", "2026-12-18", "Volotea", "", "nonstop", 1, True, True, 28),
+        flight("agp-ovd-25", "AGP", "OVD", "2026-12-25", "Volotea", "", "pair for 2 adults, nonstop", 2, True, True, 77),
+        flight("haj-bcn-15", "HAJ", "BCN", "2026-12-15", "Vueling, Iberia", "10:10", "nonstop, 10:10–12:40, 2h 30m", 1, True, True, 96, arrive="12:40", duration="2h 30m"),
+        flight("ovd-bcn-15", "OVD", "BCN", "2026-12-15", "Vueling, Iberia", "20:55", "nonstop, 20:55–22:30, 1h 35m", 1, True, True, 32, arrive="22:30", duration="1h 35m"),
+        flight("bcn-ovd-18", "BCN", "OVD", "2026-12-18", "Air Europa", "05:45", "pair for 2 adults, 1 stop via Madrid, 05:45–09:45, 4h 00m", 2, False, True, 165, arrive="09:45", duration="4h 00m"),
+        flight("bcn-ovd-22", "BCN", "OVD", "2026-12-22", "Air Europa", "05:45", "pair for 2 adults, 1 stop via Madrid, 05:45–09:45, 4h 00m", 2, False, True, 165, arrive="09:45", duration="4h 00m"),
+        flight("ovd-fra-19", "OVD", "FRA", "2026-12-19", "Air Europa", "21:05", "1 stop via Madrid, 21:05–09:45+1, 12h 40m. Not in trip totals — see Ella’s flight home.", 1, False, True, 116, arrive="09:45+1", duration="12h 40m"),
+        flight("ovd-fra-20", "OVD", "FRA", "2026-12-20", "Air Europa", "21:05", "1 stop via Madrid, 21:05–17:55+1, long layover. Not in trip totals — see Ella’s flight home. The 21:05–09:45+1 flight is 116.", 1, False, True, 98, arrive="17:55+1", duration="20h 50m"),
+        flight("ovd-fra-21", "OVD", "FRA", "2026-12-21", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:55, 7h 20m. Not in trip totals — see Ella’s flight home.", 1, False, True, 91, arrive="17:55", duration="7h 20m"),
+        flight("ovd-fra-23", "OVD", "FRA", "2026-12-23", "Air Europa", "21:05", "1 stop via Madrid, 21:05–09:45+1. Not in trip totals — see Ella’s flight home.", 1, False, True, 71, arrive="09:45+1", duration="12h 40m"),
+        flight("ovd-fra-24", "OVD", "FRA", "2026-12-24", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:55 or 21:05–09:45+1. Not in trip totals — see Ella’s flight home.", 1, False, True, 71, arrive="17:55", duration="7h 20m"),
+        flight("ovd-fra-25", "OVD", "FRA", "2026-12-25", "Air Europa", "", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 91),
+        flight("ovd-fra-26", "OVD", "FRA", "2026-12-26", "Air Europa", "", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 71),
+        flight("ovd-fra-27", "OVD", "FRA", "2026-12-27", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:55. Not in trip totals — see Ella’s flight home.", 1, False, True, 71, arrive="17:55", duration="7h 20m"),
+        flight("ovd-fra-17", "OVD", "FRA", "2026-12-17", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:55. Not in trip totals — see Ella’s flight home.", 1, False, True, 141, arrive="17:55", duration="7h 20m"),
         flight("ovd-fra-18", "OVD", "FRA", "2026-12-18", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:55, 7h 20m. Not in trip totals — see Ella’s flight home.", 1, False, True, 141, arrive="17:55", duration="7h 20m"),
-        flight("ovd-fra-22", "OVD", "FRA", "2026-12-22", "Air Europa", "", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 116),
-        flight("pmi-ovd-15", "PMI", "OVD", "2026-12-15", "Vueling, Iberia", "06:30", "pair for 2 adults, nonstop, 06:30–08:15, 1h 45m", 2, True, True, 36, arrive="08:15", duration="1h 45m"),
-        flight("pmi-ovd-16", "PMI", "OVD", "2026-12-16", "Vueling, Iberia", "06:30", "pair for 2 adults, nonstop, 06:30–08:15, 1h 45m", 2, True, True, 36, arrive="08:15", duration="1h 45m"),
-        flight("lpa-ovd-17", "LPA", "OVD", "2026-12-17", "Air Europa", "06:05", "pair for 2 adults, 1 stop via Madrid, 06:05–20:15, 13h 10m", 2, False, True, 115, arrive="20:15", duration="13h 10m"),
-        flight("lpa-ovd-18", "LPA", "OVD", "2026-12-18", "Air Europa", "06:05", "pair for 2 adults, 1 stop via Madrid, 06:05–20:15, 13h 10m", 2, False, True, 191, arrive="20:15", duration="13h 10m"),
-        flight("agp-ovd-19", "AGP", "OVD", "2026-12-19", "Air Europa", "06:20", "pair for 2 adults, 1 stop via Madrid, 06:20–09:45, 3h 25m", 2, False, True, 133, arrive="09:45", duration="3h 25m"),
-        flight("agp-ovd-20", "AGP", "OVD", "2026-12-20", "", "", "pair for 2 adults, 1 stop", 2, False, True, 133),
-        flight("bcn-ovd-16", "BCN", "OVD", "2026-12-16", "Vueling, Iberia", "07:20", "pair for 2 adults, nonstop, 07:20–08:55, 1h 35m", 2, True, True, 88, arrive="08:55", duration="1h 35m"),
-        flight("bcn-ovd-17", "BCN", "OVD", "2026-12-17", "Vueling, Iberia", "07:20", "pair for 2 adults, nonstop, 07:20–08:55, 1h 35m", 2, True, True, 144, arrive="08:55", duration="1h 35m"),
+        flight("ovd-fra-22", "OVD", "FRA", "2026-12-22", "Air Europa", "", "1 stop via Madrid. Not in trip totals — see Ella’s flight home.", 1, False, True, 141),
+        flight("pmi-ovd-15", "PMI", "OVD", "2026-12-15", "Vueling, Iberia", "06:30", "pair for 2 adults, nonstop, 06:30–08:15, 1h 45m", 2, True, True, 46, arrive="08:15", duration="1h 45m"),
+        flight("pmi-ovd-16", "PMI", "OVD", "2026-12-16", "Vueling, Iberia", "15:10", "pair for 2 adults, nonstop, 15:10–16:50, 1h 40m. 06:30 nonstop is also 86.", 2, True, True, 86, arrive="16:50", duration="1h 40m"),
+        flight("lpa-ovd-17", "LPA", "OVD", "2026-12-17", "Air Europa", "18:05", "pair for 2 adults, 1 stop via Madrid, 18:05–09:45+1, 14h 40m. Overnight, arrives next morning.", 2, False, True, 133, arrive="09:45+1", duration="14h 40m"),
+        flight("lpa-ovd-18", "LPA", "OVD", "2026-12-18", "Air Europa", "06:05", "pair for 2 adults, 1 stop via Madrid, 06:05–20:15, 13h 10m", 2, False, True, 227, arrive="20:15", duration="13h 10m"),
+        flight("agp-ovd-19", "AGP", "OVD", "2026-12-19", "Volotea", "09:45", "pair for 2 adults, nonstop, 09:45–11:25, 1h 40m", 2, True, True, 124, arrive="11:25", duration="1h 40m"),
+        flight("agp-ovd-20", "AGP", "OVD", "2026-12-20", "Air Europa", "21:10", "pair for 2 adults, 1 stop via Madrid, 21:10–09:45+1, 12h 35m. Overnight, arrives next morning.", 2, False, True, 153, arrive="09:45+1", duration="12h 35m"),
+        flight("bcn-ovd-16", "BCN", "OVD", "2026-12-16", "Vueling, Iberia", "07:20", "pair for 2 adults, nonstop, 07:20–08:55, 1h 35m", 2, True, True, 116, arrive="08:55", duration="1h 35m"),
+        flight("bcn-ovd-17", "BCN", "OVD", "2026-12-17", "Vueling, Iberia", "07:20", "pair for 2 adults, nonstop, 07:20–08:55, 1h 35m", 2, True, True, 158, arrive="08:55", duration="1h 35m"),
         {
             "id": "haj-agp-18-usd",
             "origin": "HAJ",
@@ -534,9 +536,9 @@ def build_prices() -> dict:
         airbnb("ab-lp-linda-3", "La Isleta Linda", "laspalmas", 3, 203, 67.67, "2026-12-16", "2026-12-19", "entire place", "https://www.airbnb.com/rooms/1281183146777399181?check_in=2026-12-16&check_out=2026-12-19&adults=2&currency=EUR", 5.0, 7, PHOTO_LP_LINDA, 2),
         airbnb("ab-lp-loft-7", "Loft 25, Las Canteras", "laspalmas", 7, 446, 63.71, "2026-12-15", "2026-12-22", "entire loft", "https://www.airbnb.com/rooms/18480977?check_in=2026-12-15&check_out=2026-12-22&adults=2&currency=EUR", 4.64, 342, None, 0),
         airbnb("ab-lp-mindfit-7", "MindFit Holidays 2D Eclipse", "laspalmas", 7, 474, 67.71, "2026-12-15", "2026-12-22", "entire apt", "https://www.airbnb.com/rooms/1183937454852677557?check_in=2026-12-15&check_out=2026-12-22&adults=2&currency=EUR", 4.42, 331, None, 1),
-        airbnb("ab-masp-descanso-2", "Un descanso 1", "maspalomas", 2, 148, 74, "2026-12-16", "2026-12-18", "entire apt", "https://www.airbnb.com/rooms/807751336662960005?check_in=2026-12-16&check_out=2026-12-18&adults=2&currency=EUR", 4.32, 50, PHOTO_MASP_DESCANSO, 0),
-        airbnb("ab-masp-relax-2", "Relax Playa Ingles", "maspalomas", 2, 168, 84, "2026-12-16", "2026-12-18", "entire apt", "https://www.airbnb.com/rooms/613764810682076874?check_in=2026-12-16&check_out=2026-12-18&adults=2&currency=EUR", 4.92, 24, PHOTO_MASP_RELAX, 1),
-        airbnb("ab-masp-camara-3", "Camara de la pasion (San Bartolome de Tirajana)", "maspalomas", 3, 190, 63.33, "2026-12-16", "2026-12-19", "private room", "https://www.airbnb.com/rooms/1434866096222916233?check_in=2026-12-16&check_out=2026-12-19&adults=2&currency=EUR", 4.85, 26, None, 0),
+        airbnb("ab-masp-descanso-2", "Un descanso 1", "maspalomas", 2, 141, 70.50, "2026-12-16", "2026-12-18", "entire apt", "https://www.airbnb.com/rooms/807751336662960005?check_in=2026-12-16&check_out=2026-12-18&adults=2&currency=EUR", 4.32, 50, PHOTO_MASP_DESCANSO, 0),
+        airbnb("ab-masp-relax-2", "Relax Playa Ingles", "maspalomas", 2, 159, 79.50, "2026-12-16", "2026-12-18", "entire apt", "https://www.airbnb.com/rooms/613764810682076874?check_in=2026-12-16&check_out=2026-12-18&adults=2&currency=EUR", 4.92, 24, PHOTO_MASP_RELAX, 1),
+        airbnb("ab-masp-camara-3", "Camara de la pasion (San Bartolome de Tirajana)", "maspalomas", 3, 140, 46.67, "2026-12-16", "2026-12-19", "private room", "https://www.airbnb.com/rooms/1434866096222916233?check_in=2026-12-16&check_out=2026-12-19&adults=2&currency=EUR", 4.85, 26, None, 0),
         airbnb("ab-masp-golden-3", "Apartamentos Golden Views", "maspalomas", 3, 248, 82.67, "2026-12-16", "2026-12-19", "entire apt (new)", "https://www.airbnb.com/rooms/1789799526109375250?check_in=2026-12-16&check_out=2026-12-19&adults=2&currency=EUR", "new", None, PHOTO_MASP_GOLDEN, 1),
         airbnb("ab-masp-apto-7", "Apartamento de 1 habitacion", "maspalomas", 7, 523, 74.71, "2026-12-15", "2026-12-22", "entire apt (new)", "https://www.airbnb.com/rooms/1790031823493057261?check_in=2026-12-15&check_out=2026-12-22&adults=2&currency=EUR", "new", None, None, 2),
         airbnb("ab-masp-oasis-7", "Green Oasis Bungalow 1207", "maspalomas", 7, 592, 84.57, "2026-12-15", "2026-12-22", "entire bungalow", "https://www.airbnb.com/rooms/735909769349166270?check_in=2026-12-15&check_out=2026-12-22&adults=2&currency=EUR", 4.9, 10, PHOTO_MASP_OASIS, 0),
@@ -547,25 +549,36 @@ def build_prices() -> dict:
         airbnb("ab-agp-rosa-3", "Apartamentos de Rosa Mari", "malaga", 3, 149, 49.67, "2026-12-15", "2026-12-18", "entire apt", "https://www.airbnb.com/rooms/1209985226467887125?check_in=2026-12-15&check_out=2026-12-18&adults=2&currency=EUR", 4.89, 1330, PHOTO_AGP_ROSA, 1),
         airbnb("ab-agp-rosa-7", "Apartamentos de Rosa Mari", "malaga", 7, 431, 61.57, "2026-12-18", "2026-12-25", "entire apt", "https://www.airbnb.com/rooms/1691362913350835895?check_in=2026-12-18&check_out=2026-12-25&adults=2&currency=EUR", 4.89, 1330, PHOTO_AGP_ROSA, 1),
         airbnb("ab-bcn-rambla-1", "Centro, near Rambla de Catalunya", "barcelona", 1, 45, 45, "2026-12-15", "2026-12-16", "private room", "https://www.airbnb.com/rooms/1770350867264593321?check_in=2026-12-15&check_out=2026-12-16&adults=2&currency=EUR", 4.67, 9, None, 0),
-        airbnb("ab-bcn-silvia-1", "Estudios de Silvia (Barcelona Fifteen)", "barcelona", 1, 71, 71, "2026-12-15", "2026-12-16", "entire studio", "https://www.airbnb.com/rooms/19955807?check_in=2026-12-15&check_out=2026-12-16&adults=2&currency=EUR", 4.47, 799, None, 1),
+        airbnb("ab-bcn-silvia-1", "Estudios de Silvia (Barcelona Fifteen)", "barcelona", 1, 65, 65, "2026-12-15", "2026-12-16", "entire studio", "https://www.airbnb.com/rooms/19955807?check_in=2026-12-15&check_out=2026-12-16&adults=2&currency=EUR", 4.47, 799, None, 1),
         airbnb("ab-bcn-rambla-2", "Centro, near Rambla de Catalunya", "barcelona", 2, 90, 45, "2026-12-15", "2026-12-17", "private room", "https://www.airbnb.com/rooms/1770350867264593321?check_in=2026-12-15&check_out=2026-12-17&adults=2&currency=EUR", 4.67, 9, None, 0),
         airbnb("ab-bcn-fifteen-2", "Barcelona Fifteen studios", "barcelona", 2, 151, 75.50, "2026-12-15", "2026-12-17", "entire studio", "https://www.airbnb.com/rooms/14020724?check_in=2026-12-15&check_out=2026-12-17&adults=2&currency=EUR", 4.47, 1234, None, 1),
         airbnb("ab-bcn-centre-3", "Centre, 7 blocks from La Rambla, private bath", "barcelona", 3, 135, 45, "2026-12-15", "2026-12-18", "private room", "https://www.airbnb.com/rooms/1787632500437078315?check_in=2026-12-15&check_out=2026-12-18&adults=2&currency=EUR", 4.44, 9, None, 2),
         airbnb("ab-bcn-sagrada-3", "Private room near Sagrada Familia", "barcelona", 3, 162, 54, "2026-12-15", "2026-12-18", "private room", "https://www.airbnb.com/rooms/1750175914325689796?check_in=2026-12-15&check_out=2026-12-18&adults=2&currency=EUR", 4.82, 11, None, 0),
         airbnb("ab-bcn-terraza-7", "Precioso apartamento, terraza doble, A/C", "barcelona", 7, 480, 68.57, "2026-12-15", "2026-12-22", "entire apt", "https://www.airbnb.com/rooms/44060722?check_in=2026-12-15&check_out=2026-12-22&adults=2&currency=EUR", 4.44, 166, None, 1),
-        airbnb("ab-bcn-fabrica-7", "La Fabrica &Co, studio double bed", "barcelona", 7, 550, 78.57, "2026-12-15", "2026-12-22", "entire studio", "https://www.airbnb.com/rooms/1157033654900525674?check_in=2026-12-15&check_out=2026-12-22&adults=2&currency=EUR", 4.85, 205, None, 2),
+        airbnb("ab-bcn-fabrica-7", "La Fabrica &Co, studio double bed", "barcelona", 7, 538, 76.86, "2026-12-15", "2026-12-22", "entire studio", "https://www.airbnb.com/rooms/1157033654900525674?check_in=2026-12-15&check_out=2026-12-22&adults=2&currency=EUR", 4.85, 205, None, 2),
     ]
 
-    not_found_28 = {
-        "ab-lp-rose-2", "ab-lp-brocante-2", "ab-lp-canteras-3", "ab-lp-loft-7", "ab-lp-mindfit-7",
-        "ab-masp-camara-3", "ab-masp-oasis-7",
-        "ab-bcn-fifteen-2", "ab-bcn-sagrada-3", "ab-bcn-fabrica-7",
+    not_found_2dec = {
+        "ab-lp-rose-2": "2026-11-27",
+        "ab-lp-brocante-2": "2026-11-27",
+        "ab-lp-canteras-3": "2026-11-27",
+        "ab-lp-linda-3": "2026-11-28",
+        "ab-lp-loft-7": "2026-11-27",
+        "ab-lp-mindfit-7": "2026-11-27",
+        "ab-masp-apto-7": "2026-11-28",
+        "ab-masp-oasis-7": "2026-11-27",
+        "ab-palma-ensuite-7": "2026-11-28",
+        "ab-agp-hab-1": "2026-11-28",
+        "ab-agp-rosa-3": "2026-11-28",
+        "ab-bcn-fifteen-2": "2026-11-27",
+        "ab-bcn-sagrada-3": "2026-11-27",
+        "ab-bcn-terraza-7": "2026-11-28",
     }
     for h in hotels:
-        if h.get("source") == "airbnb" and h["id"] in not_found_28:
-            h["checked"] = "2026-11-27"
+        if h.get("source") == "airbnb" and h["id"] in not_found_2dec:
+            h["checked"] = not_found_2dec[h["id"]]
             h["recheck_live"] = True
-            h["unverified"] = "unverified 28 Nov"
+            h["unverified"] = "unverified 2 Dec"
 
     airbnb_for_plan = {
         "palma-1": ["ab-palma-bano-1", "ab-palma-bonany-1"],
@@ -719,10 +732,10 @@ def build_prices() -> dict:
         pick_stay(plan, hlookup, airbnb_for_plan)
 
     data = {
-        "snapshot": "2026-12-01",
+        "snapshot": "2026-12-02",
         "hotels_checked": "2026-11-22",
-        "rooms_checked": "2026-11-28",
-        "home_flights_checked": "2026-12-01",
+        "rooms_checked": "2026-12-02",
+        "home_flights_checked": "2026-12-02",
         "usd_to_eur": USD_TO_EUR,
         "ella_home": ella_home_data.payload(gf),
         "flights": flights,
@@ -735,13 +748,13 @@ def build_prices() -> dict:
         ],
         "usd_partials": {"alameda": 651, "malabar": 706},
         "notes": {
-            "itinerary": "Ella HAJ→city; Ali OVD→city; private stay for all N city nights (1, 2, 3 or 7); both city→OVD (2 adults, stored as a pair); days in Asturias at home (no hotel); Ella flies home whenever she chooses. Trip totals do not include her flight home. Totals use the cheapest verified private option (Airbnb 28 Nov vs Booking 22 Nov). Never a shared room.",
-            "ovd_fra": "Home flights are listed separately under ella_home. No December nonstop from Oviedo. OVD→FRA 17 Dec 91, 18-19 Dec 141, 20 Dec 116, 21 Dec 71 Iberia, 22 Dec 116, 23-31 Dec 62. Rechecked 28 Nov 2026.",
+            "itinerary": "Ella HAJ→city; Ali OVD→city; private stay for all N city nights (1, 2, 3 or 7); both city→OVD (2 adults, stored as a pair); days in Asturias at home (no hotel); Ella flies home whenever she chooses. Trip totals do not include her flight home. Totals use the cheapest verified private option (Airbnb 2 Dec vs Booking 22 Nov). Never a shared room.",
+            "ovd_fra": "Home flights are listed separately under ella_home. No December nonstop from Oviedo. OVD->FRA 17 Dec 141, 18 Dec 141, 19 Dec 116, 20 Dec 98, 21 Dec 91, 22 Dec 141, 23-24 and 26-31 Dec 71, 25 Dec 91. Rechecked 2 Dec 2026.",
             "needs_check": [
-                "Maspalomas 1n 16–17 Dec: no Airbnb in town within €35–85. Booking search and Google Hotels Axel Beach ~€161. Same LPA flights as Las Palmas 1n. City flights only: 249.",
-                "Booking.com hotel euro prices: last checked 22 Nov 2026, could not re-verify 28 Nov — recheck live.",
+                "Maspalomas 1n 16–17 Dec: no Airbnb in town within €35–85. Booking search and Google Hotels Axel Beach ~€161. Same LPA flights as Las Palmas 1n. City flights only: 329.",
+                "Booking.com hotel euro prices: last checked 22 Nov 2026, could not re-verify 2 Dec — recheck live.",
                 "ALSA buses Gijón→BIO/SDR for Ella’s home flight: mid-December tickets not live-verified.",
-                "Airbnb listings not found in the 28 Nov search results keep their 27 Nov price - recheck live.",
+                "Airbnb listings not found in the 2 Dec search results keep their earlier price - recheck live.",
             ],
         },
     }
@@ -847,7 +860,7 @@ def stay_block(plan, fmap, hmap, dest_id, extra_html=""):
         if ah.get("source") == "airbnb":
             src_note = f"Airbnb, fees included, {pretty(ah.get('checked') or '2026-11-28')}"
             if ah.get("recheck_live"):
-                src_note += " — not found 28 November, recheck live"
+                src_note += " — not found in the 2 December search, recheck live"
         elif ah.get("recheck_live"):
             src_note = "Booking.com, 22 November — recheck live"
         else:
@@ -865,7 +878,7 @@ def stay_block(plan, fmap, hmap, dest_id, extra_html=""):
         hotel_who = escape(hotel["name"])
         checked_bit = (
             f"checked {escape(pretty_full(hotel.get('checked') or '2026-11-28'))}"
-            + (" — not found in the 28 November search, recheck live" if hotel.get("recheck_live") else "")
+            + (" — not found in the 2 December search, recheck live" if hotel.get("recheck_live") else "")
         )
         stay_copy = (
             f"Private stay for two at {hotel_who} ({escape(hotel['room_type'])}). "
@@ -938,7 +951,7 @@ def stay_block(plan, fmap, hmap, dest_id, extra_html=""):
     if airbnb_cards:
         airbnb_block = f"""
         <h4 class="hotels-title">Airbnb for these dates</h4>
-        <p class="fine">Private rooms and whole places only — never a shared room. Stay totals from airbnb.es on <span data-bind="rooms_checked">28 November 2026</span>, fees included, 2 adults. Listings not found today keep the 27 November price — recheck live.</p>
+        <p class="fine">Private rooms and whole places only — never a shared room. Stay totals from airbnb.es on <span data-bind="rooms_checked">2 December 2026</span>, fees included, 2 adults. Listings not found today keep their earlier price — recheck live.</p>
         <div class="hotel-grid">
           {''.join(airbnb_cards)}
         </div>"""
@@ -1024,7 +1037,7 @@ def hotel_card(h, used_in=""):
         approx = (
             f'<p class="hotel-approx">EUR stay total, Airbnb, fees included, 2 adults. '
             f"{night_bit}. Checked {pretty_full(h.get('checked') or '2026-11-28')}"
-            f"{' — not found 28 November, recheck live' if h.get('recheck_live') else ''}.</p>"
+            f"{' — not found in the 2 December search, recheck live' if h.get('recheck_live') else ''}.</p>"
         )
         see = h["airbnb_url"]
         see_label = "Book on Airbnb"
@@ -1103,7 +1116,7 @@ DESTS = [
         "extra": {
             "palma-1": '<p class="fine">Best inbound alignment: both arrive 14 December (Ella’s Eurowings nonstop). Hotels for one night (Google Hotels, taxes included, 1 USD ≈ 0.911 EUR): <a href="https://www.google.com/travel/hotels/entity/ChgIs8fDpOumy_DmARoLL2cvMXRqMmYwamIQAQ?checkin=2026-12-14&amp;checkout=2026-12-15&amp;adults=2&amp;curr=EUR" target="_blank" rel="noopener noreferrer">Hotel Joan Miro Museum</a> about €68; <a href="https://www.google.com/travel/hotels/entity/ChkI1Or1xO_I6N42Gg0vZy8xMXN2NTc3NXltEAE?checkin=2026-12-14&amp;checkout=2026-12-15&amp;adults=2&amp;curr=EUR" target="_blank" rel="noopener noreferrer">Belle Marivent Boutique Hotel</a> about €75. Display only — not in the trip total.</p>',
             "palma-2": '<p class="fine">Same 14 December inbounds as the one-night plan.</p>',
-            "palma-7": '<p class="fine">Home to Asturias on 21 December is Vueling 06:30 — an early start.</p>',
+            "palma-7": '<p class="fine">Home to Asturias on 21 December is the overnight Air Europa via Madrid (21:10–09:45 next morning). The Vueling nonstop 06:30 is dearer at €124 for two.</p>',
         },
     },
     {
@@ -1128,9 +1141,9 @@ DESTS = [
             "canaria-lp-7": "Booking.com week, checked 22 November — recheck live.",
         },
         "extra": {
-            "lp-1": '<p class="fine">Uses Ella’s <span data-bind="f:haj-lpa-16">€72</span> nonstop on 16 December. The 17 December flight home for two is dearer than the 19 December three-night return. Hotels for one night (Google Hotels): <a href="https://www.google.com/travel/hotels/entity/ChkI55fevZql9bNDGg0vZy8xMXA5bnowM2M1EAE?checkin=2026-12-16&amp;checkout=2026-12-17&amp;adults=2&amp;curr=EUR" target="_blank" rel="noopener noreferrer">Alma Canaria Apartments &amp; Rooms</a> about €45. Display only — not in the trip total.</p>',
+            "lp-1": '<p class="fine">Uses Ella’s <span data-bind="f:haj-lpa-16">€120</span> Eurowings nonstop on 16 December. The 17 December flight home for two is overnight and dearer than the 19 December Volotea nonstop. Hotels for one night (Google Hotels): <a href="https://www.google.com/travel/hotels/entity/ChkI55fevZql9bNDGg0vZy8xMXA5bnowM2M1EAE?checkin=2026-12-16&amp;checkout=2026-12-17&amp;adults=2&amp;curr=EUR" target="_blank" rel="noopener noreferrer">Alma Canaria Apartments &amp; Rooms</a> about €45. Display only — not in the trip total.</p>',
             "lp-2": '<p class="fine">Same cheap 16 December inbounds. The 18 December flight home for two is expensive.</p>',
-            "lp-7": '<p class="fine">The 15 December Hannover hop no longer shows the TUI fly nonstop at €71 — cheapest on Google Flights is now Vueling/Iberia, 1 stop via Barcelona, <span data-bind="f:haj-lpa-15">€130</span> (nonstop gone/unverified). Arriving a day later, 16–22 December, keeps Ella on the <span data-bind="f:haj-lpa-16">€72</span> Eurowings nonstop (city flights <span data-bind="b:gc-16-22">€225</span>). That is not the headline seven-night total.</p>',
+            "lp-7": '<p class="fine">The 15 December Hannover hop no longer shows the TUI fly nonstop at €71 — cheapest on Google Flights is now Vueling/Iberia, 1 stop via Barcelona, <span data-bind="f:haj-lpa-15">€154</span> (nonstop gone/unverified). Arriving a day later, 16–22 December, keeps Ella on the <span data-bind="f:haj-lpa-16">€120</span> Eurowings nonstop (city flights <span data-bind="b:gc-16-22">€287</span>). That is not the headline seven-night total.</p>',
         },
     },
     {
@@ -1153,8 +1166,8 @@ DESTS = [
         "extra": {
             "masp-1": '<p class="fine">Same Gran Canaria flights as Las Palmas — airport LPA, Ella’s 16 December nonstop. No Airbnb in town within €35–85 — <a href="https://www.airbnb.es/s/Maspalomas--Spain/homes?checkin=2026-12-16&amp;checkout=2026-12-17&amp;adults=2&amp;price_min=35&amp;price_max=85&amp;currency=EUR" target="_blank" rel="noopener noreferrer">check live on Airbnb</a>. Cheapest hotel that night on Google: Axel Beach Maspalomas about €161. Display only — not in the trip total.</p>',
             "masp-2": '<p class="fine">Same 16 December inbounds. The 18 December LPA→OVD pair is expensive.</p>',
-            "masp-3": '<p class="fine">Ali’s inbound has a dearer Binter nonstop at <span data-bind="f:ovd-lpa-16-binter">€186</span>; the total uses Air Europa via Madrid at <span data-bind="f:ovd-lpa-16">€62</span>.</p>',
-            "masp-7": '<p class="fine">The 15 December Hannover hop no longer shows the TUI fly nonstop at €71 — cheapest on Google Flights is now Vueling/Iberia, 1 stop via Barcelona, <span data-bind="f:haj-lpa-15">€130</span> (nonstop gone/unverified). Arriving 16–22 December keeps Ella on the <span data-bind="f:haj-lpa-16">€72</span> Eurowings nonstop (city flights <span data-bind="b:gc-16-22">€225</span>). That is not the headline seven-night total.</p>',
+            "masp-3": '<p class="fine">Ali’s inbound has a dearer Binter nonstop at <span data-bind="f:ovd-lpa-16-binter">€211</span>; the total uses Air Europa via Madrid at <span data-bind="f:ovd-lpa-16">€76</span>.</p>',
+            "masp-7": '<p class="fine">The 15 December Hannover hop no longer shows the TUI fly nonstop at €71 — cheapest on Google Flights is now Vueling/Iberia, 1 stop via Barcelona, <span data-bind="f:haj-lpa-15">€154</span> (nonstop gone/unverified). Arriving 16–22 December keeps Ella on the <span data-bind="f:haj-lpa-16">€120</span> Eurowings nonstop (city flights <span data-bind="b:gc-16-22">€287</span>). That is not the headline seven-night total.</p>',
         },
     },
     {
@@ -1365,7 +1378,7 @@ def home_section(data: dict) -> str:
         <div>
           <p class="kicker">Whenever you like</p>
           <h2>Ella’s flight home</h2>
-          <p>Stay in Asturias as long as you want — Ali is happy if you stay longer. This is separate from the city trip totals, so you can pick the day. Window 17 December 2026 – 4 January 2027. Home is near Hannover, so these options land at Hannover, Hamburg, Bremen, Düsseldorf or Cologne — Frankfurt is the backup. Amsterdam is too far. Prices checked <span data-bind="home_flights_checked">1 December 2026</span>, one adult, economy, one way, euros including taxes as Google Flights showed them. Nothing is booked.</p>
+          <p>Stay in Asturias as long as you want — Ali is happy if you stay longer. This is separate from the city trip totals, so you can pick the day. Window 17 December 2026 – 4 January 2027. Home is near Hannover, so these options land at Hannover, Hamburg, Bremen, Düsseldorf or Cologne — Frankfurt is the backup. Amsterdam is too far. Prices checked <span data-bind="home_flights_checked">2 December 2026</span>, one adult, economy, one way, euros including taxes as Google Flights showed them. Nothing is booked.</p>
           <p>There is <strong>no December nonstop from Oviedo</strong> to Hannover, Frankfurt, Hamburg or Düsseldorf. Lufthansa’s Oviedo–Frankfurt nonstop starts in March 2027. The one confirmed nonstop is Eurowings Bilbao → Düsseldorf.</p>
         </div>
       </header>
@@ -1375,7 +1388,7 @@ def home_section(data: dict) -> str:
         {home_pick_card(cheapest_ovd, "gold", "Cheapest from Oviedo")}
         {home_pick_card(cheapest, "gold", "Cheapest overall")}
       </div>
-      <p class="aside">Bilbao and Santander need a bus from Gijón. Bilbao about €31–50 and 4.5–6 hours; Santander about €20–23 and 3–4 hours. Those bus fares are recent published prices, <strong>not live-verified</strong> for the exact mid-December day — recheck before you book. The cheapest flight into Hannover itself is now Bilbao → Hannover €89 on 30 December (add the bus). From Oviedo, 21 December €108 is cheaper than 23 December €116, and needs no bus.</p>
+      <p class="aside">Bilbao and Santander need a bus from Gijón. Bilbao about €31–50 and 4.5–6 hours; Santander about €20–23 and 3–4 hours. Those bus fares are recent published prices, <strong>not live-verified</strong> for the exact mid-December day — recheck before you book. The cheapest flight into Hannover itself is now Bilbao → Hannover €110 on 30 December (add the bus). From Oviedo, 23 December €116 is cheaper than 21 December €148, and needs no bus.</p>
       <h3 class="hotels-title">Options near Hannover</h3>
       <p class="fine">Sorted closest first: Hannover, Hamburg, Bremen, Düsseldorf, Cologne, then Frankfurt as a backup. Flight only. Add the bus for Bilbao and Santander. Book opens Google Flights for that day.</p>
       <div class="table-wrap">
@@ -1399,7 +1412,7 @@ def home_section(data: dict) -> str:
         </table>
       </div>
       <h3 class="hotels-title">Pick a date: Oviedo → Frankfurt</h3>
-      <p class="fine">Confirmed opened fares, 28 November 2026. 21 December is Iberia; the rest are Air Europa, one stop via Madrid.</p>
+      <p class="fine">Confirmed opened fares, 2 December 2026. All Air Europa, one stop via Madrid.</p>
       <div class="date-pills">
         {date_pills(home["calendar"]["ovd_fra"], "homecal")}
       </div>
@@ -1575,7 +1588,7 @@ def build_html(data: dict) -> str:
     <div class="container">
       <p class="kicker">For Ella</p>
       <h2>How this trip actually works</h2>
-      <p>You fly from Hannover to the city. Ali flies from Oviedo. Trip length is flexible: one night, two, three, or a week. You share a <strong>private stay for two</strong> for every night in the city — check-in on the day you arrive, check-out on the day you fly together to Asturias. Then days in Asturias at home, no hotel — stay as long as you like. Your flight home is separate, so you can pick the day. Totals use the cheapest verified private option: Airbnb checked <span data-bind="rooms_checked">28 November 2026</span> versus Booking hotels checked <span data-bind="hotels_checked">22 November 2026</span> (recheck Booking live — we could not re-verify those today). Never a shared room.</p>
+      <p>You fly from Hannover to the city. Ali flies from Oviedo. Trip length is flexible: one night, two, three, or a week. You share a <strong>private stay for two</strong> for every night in the city — check-in on the day you arrive, check-out on the day you fly together to Asturias. Then days in Asturias at home, no hotel — stay as long as you like. Your flight home is separate, so you can pick the day. Totals use the cheapest verified private option: Airbnb checked <span data-bind="rooms_checked">2 December 2026</span> versus Booking hotels checked <span data-bind="hotels_checked">22 November 2026</span> (recheck Booking live — we could not re-verify those today). Never a shared room.</p>
       <ol class="shape">
         <li><strong>You</strong> — Hannover (HAJ) → the city.</li>
         <li><strong>Ali</strong> — Oviedo / Asturias (OVD) → the city.</li>
@@ -1584,7 +1597,7 @@ def build_html(data: dict) -> str:
         <li><strong>Days in Asturias</strong> — at home, no hotel. Stay longer if you want.</li>
         <li><strong>You</strong> — fly home whenever you choose. See <a href="#ella-home">Ella’s flight home</a>. Not in the trip totals.</li>
       </ol>
-      <p class="aside">This page does not process payment. Flight snapshot <span data-bind="snapshot">1 December 2026</span>. Rooms checked <span data-bind="rooms_checked">28 November 2026</span>. Booking hotels last checked <span data-bind="hotels_checked">22 November 2026</span> — recheck live. Flights are economy, no checked bags. Recheck before you pay. Food, buses, transfers, tickets, bags and insurance are not included. Self-transfers are separate tickets.</p>
+      <p class="aside">This page does not process payment. Flight snapshot <span data-bind="snapshot">2 December 2026</span>. Rooms checked <span data-bind="rooms_checked">2 December 2026</span>. Booking hotels last checked <span data-bind="hotels_checked">22 November 2026</span> — recheck live. Flights are economy, no checked bags. Recheck before you pay. Food, buses, transfers, tickets, bags and insurance are not included. Self-transfers are separate tickets.</p>
     </div>
   </section>
 
@@ -1621,7 +1634,7 @@ def build_html(data: dict) -> str:
   <footer class="site-foot">
     <div class="container">
       <p>A private page for two people. Ella’s first name is on the buttons because Ali asked. No last names. Photographs are Wikimedia Commons files — credits in <a href="./photos/CREDITS.md">photos/CREDITS.md</a>.</p>
-      <p>Live at <a href="https://aliattia10.github.io/january-island-choice/">aliattia10.github.io/january-island-choice</a>. Flight snapshot <span data-bind="snapshot">1 December 2026</span>. Rooms checked <span data-bind="rooms_checked">28 November 2026</span>. Home flights checked <span data-bind="home_flights_checked">1 December 2026</span>.</p>
+      <p>Live at <a href="https://aliattia10.github.io/january-island-choice/">aliattia10.github.io/january-island-choice</a>. Flight snapshot <span data-bind="snapshot">2 December 2026</span>. Rooms checked <span data-bind="rooms_checked">2 December 2026</span>. Home flights checked <span data-bind="home_flights_checked">2 December 2026</span>.</p>
     </div>
   </footer>
   <script src="./app.js" defer></script>

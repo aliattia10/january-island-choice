@@ -23,7 +23,7 @@ There is no December nonstop from Oviedo. Lufthansa’s direct starts in March 2
 
 Prices come from [`data/prices.json`](data/prices.json). Flight fares can be refreshed with [`scripts/update_prices.py`](scripts/update_prices.py) (`fast-flights`) and by the daily GitHub Action at 06:30 UTC, which stops after 14 December 2026. That script also refreshes `ella_home` options and the Oviedo date lists. Rebuild the page with [`scripts/_rebuild.py`](scripts/_rebuild.py).
 
-Flight snapshot is 3 December 2026. Economy, no checked bags. Inbound is one adult. The dest→OVD figure in the totals is for two adults.
+Flight snapshot is 4 December 2026. Economy, no checked bags. Inbound is one adult. The dest→OVD figure in the totals is for two adults.
 
 Rooms were checked 3 December 2026 on Airbnb (airbnb.es, EUR stay totals for 2 adults, fees included). Listings shown unavailable that day keep their earlier price and are labelled unconfirmed. Booking.com hotel euro prices were last checked 22 November 2026 except Brick Palma 3 nights and NV Palacio 7 nights (3 December) — the page labels the rest **recheck live**, but they still compete with Airbnb when choosing the cheapest stay. Nicer 3–4★ rooms from the Booking check came back in USD and stay out of euro totals. 1 USD ≈ 0.911 EUR (EUR/USD ~1.0975 on 27 November) is only for those USD cards.
 
@@ -31,13 +31,13 @@ Google Hotels one-night lines are display only, not in the trip total.
 
 Home flights (`ella_home`) were checked 3 December 2026 on Google Flights (`home_flights_checked`). Near Hannover only: HAJ, HAM, BRE, DUS, CGN, plus FRA as a backup. Cheapest into Hannover is Oviedo 23 December €60 (no bus). Cheapest overall home flight is Oviedo → Hamburg 20 December €51.
 
-**Cheapest complete trip** (city flights + room, no home flight): 1 night Palma €259. **Best value** per city is the cheapest full city stay (room + all three city flights).
+**Cheapest complete trip** (city flights + room, no home flight): 1 night Palma €254. **Best value** per city is the cheapest full city stay (room + all three city flights).
 
 | City | 1 night | 2 nights | 3 nights | 7 nights |
 | --- | --- | --- | --- | --- |
-| Palma | €259 complete (Airbnb €59) | €337 complete (Airbnb €117) | €476 complete (Airbnb €176) | €747 complete (Airbnb €410) |
-| Las Palmas | €377 complete (Airbnb €48) | €581 complete (Airbnb €110) | €495 complete (Booking Isleta €155) | €815 complete (Airbnb €446) |
-| Maspalomas | flights €329 + room check live | €605 complete (Airbnb €134) | €480 complete (Airbnb €140) | €892 complete (Airbnb €523) |
+| Palma | €254 complete (Airbnb €59) | €332 complete (Airbnb €117) | €471 complete (Airbnb €176) | €742 complete (Airbnb €410) |
+| Las Palmas | €377 complete (Airbnb €48) | €581 complete (Airbnb €110) | €454 complete (Booking Isleta €155) | €815 complete (Airbnb €446) |
+| Maspalomas | flights €329 + room check live | €605 complete (Airbnb €134) | €439 complete (Airbnb €140) | €892 complete (Airbnb €523) |
 | Málaga | €314 complete (Airbnb €39) | €416 complete (Airbnb €112) | €518 complete (Booking NV €115) | €556 complete (Booking NV €314) |
 | Barcelona | €330 complete (Airbnb €42) | €414 complete (Airbnb €84) | €463 complete (Airbnb €126) | €747 complete (Booking House €410) |
 

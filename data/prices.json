@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-03",
+  "snapshot": "2026-12-04",
   "hotels_checked": "2026-11-22",
   "rooms_checked": "2026-12-03",
   "home_flights_checked": "2026-12-03",
@@ -1230,7 +1230,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE0agcIARIDT1ZEcgcIARIDUE1JQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "10:25",
       "duration": "1h 35m",
-      "price_eur": 36
+      "price_eur": 31
     },
     {
       "id": "pmi-ovd-17",
@@ -1328,7 +1328,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTFBBcgcIARIDT1ZEQAFAAUgBcAGCAQsI____________AZgBAg&curr=EUR&hl=en",
       "arrive": "22:40",
       "duration": "2h 55m",
-      "price_eur": 144
+      "price_eur": 103
     },
     {
       "id": "haj-lpa-15",
@@ -3641,13 +3641,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 116,
-      "partial_eur": 259,
-      "subtotal_eur": 259,
-      "total_eur": 259,
+      "inbound_eur": 111,
+      "partial_eur": 254,
+      "subtotal_eur": 254,
+      "total_eur": 254,
       "total_complete": true,
-      "alt_subtotal_eur": 276,
-      "alt_total_eur": 276
+      "alt_subtotal_eur": 271,
+      "alt_total_eur": 271
     },
     {
       "id": "palma-2",
@@ -3676,13 +3676,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 116,
-      "partial_eur": 337,
-      "subtotal_eur": 337,
-      "total_eur": 337,
+      "inbound_eur": 111,
+      "partial_eur": 332,
+      "subtotal_eur": 332,
+      "total_eur": 332,
       "total_complete": true,
-      "alt_subtotal_eur": 371,
-      "alt_total_eur": 371
+      "alt_subtotal_eur": 366,
+      "alt_total_eur": 366
     },
     {
       "id": "palma-3",
@@ -3712,13 +3712,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 116,
-      "partial_eur": 476,
-      "subtotal_eur": 476,
-      "total_eur": 476,
+      "inbound_eur": 111,
+      "partial_eur": 471,
+      "subtotal_eur": 471,
+      "total_eur": 471,
       "total_complete": true,
-      "alt_subtotal_eur": 514,
-      "alt_total_eur": 514
+      "alt_subtotal_eur": 509,
+      "alt_total_eur": 509
     },
     {
       "id": "palma-7",
@@ -3748,13 +3748,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 116,
-      "partial_eur": 747,
-      "subtotal_eur": 747,
-      "total_eur": 747,
+      "inbound_eur": 111,
+      "partial_eur": 742,
+      "subtotal_eur": 742,
+      "total_eur": 742,
       "total_complete": true,
-      "alt_subtotal_eur": 809,
-      "alt_total_eur": 809
+      "alt_subtotal_eur": 804,
+      "alt_total_eur": 804
     },
     {
       "id": "masp-1",
@@ -3849,12 +3849,12 @@
       "hotel_missing": false,
       "fra_known": false,
       "inbound_eur": 196,
-      "partial_eur": 480,
-      "subtotal_eur": 480,
-      "total_eur": 480,
+      "partial_eur": 439,
+      "subtotal_eur": 439,
+      "total_eur": 439,
       "total_complete": true,
-      "alt_subtotal_eur": 570,
-      "alt_total_eur": 570
+      "alt_subtotal_eur": 529,
+      "alt_total_eur": 529
     },
     {
       "id": "masp-7",
@@ -3990,12 +3990,12 @@
       "hotel_missing": false,
       "fra_known": false,
       "inbound_eur": 196,
-      "partial_eur": 495,
-      "subtotal_eur": 495,
-      "total_eur": 495,
+      "partial_eur": 454,
+      "subtotal_eur": 454,
+      "total_eur": 454,
       "total_complete": true,
-      "alt_subtotal_eur": 516,
-      "alt_total_eur": 516
+      "alt_subtotal_eur": 475,
+      "alt_total_eur": 475
     },
     {
       "id": "lp-7",
@@ -4321,7 +4321,7 @@
         "ovd-lpa-16",
         "lpa-ovd-19"
       ],
-      "total_eur": 340
+      "total_eur": 299
     },
     {
       "id": "gc-7",

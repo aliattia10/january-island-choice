@@ -410,13 +410,13 @@ def plan_totals(plan, flights, hotels):
 def build_prices() -> dict:
     flights = [
         flight("haj-pmi-14", "HAJ", "PMI", "2026-12-14", "Eurowings", "07:55", "nonstop, 07:55–10:25, 2h 30m", 1, True, True, 80, arrive="10:25", duration="2h 30m"),
-        flight("ovd-pmi-14", "OVD", "PMI", "2026-12-14", "Vueling, Iberia", "08:50", "nonstop, 08:50–10:25, 1h 35m", 1, True, True, 36, arrive="10:25", duration="1h 35m"),
+        flight("ovd-pmi-14", "OVD", "PMI", "2026-12-14", "Vueling, Iberia", "08:50", "nonstop, 08:50–10:25, 1h 35m", 1, True, True, 31, arrive="10:25", duration="1h 35m"),
         flight("pmi-ovd-17", "PMI", "OVD", "2026-12-17", "Vueling", "08:00", "pair for 2 adults, nonstop, 08:00", 2, True, True, 184),
         flight("pmi-ovd-21", "PMI", "OVD", "2026-12-21", "Air Europa", "21:10", "pair for 2 adults, 1 stop via Madrid, 21:10–09:45+1, 12h 35m. Cheapest overnight; Vueling nonstop 06:30 is 124 for two.", 2, False, True, 221, arrive="09:45+1", duration="12h 35m"),
         flight("haj-lpa-16", "HAJ", "LPA", "2026-12-16", "Eurowings", "12:50", "nonstop, 12:50–16:50, 5h 00m", 1, True, True, 120, arrive="16:50", duration="5h 00m"),
         flight("ovd-lpa-16", "OVD", "LPA", "2026-12-16", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:05, 7h 30m", 1, False, True, 76, arrive="17:05", duration="7h 30m"),
         flight("ovd-lpa-16-binter", "OVD", "LPA", "2026-12-16", "Binter", "19:05", "nonstop alternative, 19:05, not used in totals", 1, True, True, 211),
-        flight("lpa-ovd-19", "LPA", "OVD", "2026-12-19", "Volotea", "18:45", "pair for 2 adults, nonstop, 18:45–22:40, 2h 55m", 2, True, True, 144, arrive="22:40", duration="2h 55m"),
+        flight("lpa-ovd-19", "LPA", "OVD", "2026-12-19", "Volotea", "18:45", "pair for 2 adults, nonstop, 18:45–22:40, 2h 55m", 2, True, True, 103, arrive="22:40", duration="2h 55m"),
         flight("haj-lpa-15", "HAJ", "LPA", "2026-12-15", "Vueling, Iberia", "10:10", "1 stop via Barcelona, 10:10–22:35, 13h 25m. TUI fly nonstop no longer shown.", 1, False, True, 190, arrive="22:35", duration="13h 25m"),
         flight("ovd-lpa-15", "OVD", "LPA", "2026-12-15", "Air Europa", "10:35", "1 stop via Madrid, 10:35–17:05, 7h 30m", 1, False, True, 76, arrive="17:05", duration="7h 30m"),
         flight("lpa-ovd-22", "LPA", "OVD", "2026-12-22", "Volotea", "09:25", "pair for 2 adults, nonstop, 09:25–13:20, 2h 55m", 2, True, True, 103, arrive="13:20", duration="2h 55m"),
@@ -750,7 +750,7 @@ def build_prices() -> dict:
         pick_stay(plan, hlookup, airbnb_for_plan)
 
     data = {
-        "snapshot": "2026-12-03",
+        "snapshot": "2026-12-04",
         "hotels_checked": "2026-11-22",
         "rooms_checked": "2026-12-03",
         "home_flights_checked": "2026-12-03",
@@ -1615,7 +1615,7 @@ def build_html(data: dict) -> str:
         <li><strong>Days in Asturias</strong> — at home, no hotel. Stay longer if you want.</li>
         <li><strong>You</strong> — fly home whenever you choose. See <a href="#ella-home">Ella’s flight home</a>. Not in the trip totals.</li>
       </ol>
-      <p class="aside">This page does not process payment. Flight snapshot <span data-bind="snapshot">3 December 2026</span>. Rooms checked <span data-bind="rooms_checked">3 December 2026</span>. Booking hotels last checked <span data-bind="hotels_checked">22 November 2026</span> — recheck live. Flights are economy, no checked bags. Recheck before you pay. Food, buses, transfers, tickets, bags and insurance are not included. Self-transfers are separate tickets.</p>
+      <p class="aside">This page does not process payment. Flight snapshot <span data-bind="snapshot">4 December 2026</span>. Rooms checked <span data-bind="rooms_checked">3 December 2026</span>. Booking hotels last checked <span data-bind="hotels_checked">22 November 2026</span> — recheck live. Flights are economy, no checked bags. Recheck before you pay. Food, buses, transfers, tickets, bags and insurance are not included. Self-transfers are separate tickets.</p>
     </div>
   </section>
 
@@ -1652,7 +1652,7 @@ def build_html(data: dict) -> str:
   <footer class="site-foot">
     <div class="container">
       <p>A private page for two people. Ella’s first name is on the buttons because Ali asked. No last names. Photographs are Wikimedia Commons files — credits in <a href="./photos/CREDITS.md">photos/CREDITS.md</a>.</p>
-      <p>Live at <a href="https://aliattia10.github.io/january-island-choice/">aliattia10.github.io/january-island-choice</a>. Flight snapshot <span data-bind="snapshot">3 December 2026</span>. Rooms checked <span data-bind="rooms_checked">3 December 2026</span>. Home flights checked <span data-bind="home_flights_checked">3 December 2026</span>.</p>
+      <p>Live at <a href="https://aliattia10.github.io/january-island-choice/">aliattia10.github.io/january-island-choice</a>. Flight snapshot <span data-bind="snapshot">4 December 2026</span>. Rooms checked <span data-bind="rooms_checked">3 December 2026</span>. Home flights checked <span data-bind="home_flights_checked">3 December 2026</span>.</p>
     </div>
   </footer>
   <script src="./app.js" defer></script>

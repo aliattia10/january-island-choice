@@ -1,52 +1,17 @@
 {
-  "snapshot": "2026-12-04",
+  "snapshot": "2026-12-05",
   "hotels_checked": "2026-11-22",
   "rooms_checked": "2026-12-03",
-  "home_flights_checked": "2026-12-03",
+  "home_flights_checked": "2026-12-05",
   "usd_to_eur": 0.911,
   "ella_home": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-05",
     "window_start": "2026-12-17",
     "window_end": "2027-01-04",
     "options": [
       {
-        "id": "home-23",
-        "rank": 1,
-        "origin": "OVD",
-        "destination": "HAJ",
-        "date": "2026-12-23",
-        "dates": [
-          "2026-12-23"
-        ],
-        "price_eur": 60,
-        "price_status": "known",
-        "airline": "Vueling, Iberia",
-        "stops": 1,
-        "via": "BCN",
-        "nonstop": false,
-        "duration": "10h25",
-        "times": "23:00–09:25+1",
-        "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
-        "links": [
-          {
-            "date": "2026-12-23",
-            "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"
-          }
-        ],
-        "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
-        "bus": null,
-        "badges": [
-          "haj_ovd",
-          "cheapest_haj"
-        ],
-        "note": "Lands at home, no bus. Cheapest flight into Hannover and cheapest Oviedo fare that lands at home. 21 December Oviedo is €107. Bilbao 30 December €112 needs the bus.",
-        "verified": true,
-        "fetch": true,
-        "adults": 1
-      },
-      {
         "id": "home-19",
-        "rank": 2,
+        "rank": 1,
         "origin": "BIO",
         "destination": "HAJ",
         "date": "2026-12-23",
@@ -70,15 +35,17 @@
         ],
         "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
         "bus": "Add a bus from Gijón: about €31–50 and 4.5–6 hours (ALSA + airport bus). Mid-December tickets not live-verified.",
-        "badges": [],
-        "note": "Lands at home. Plus the bus (~€31–50). Oviedo 23 December €60 needs no bus.",
+        "badges": [
+          "cheapest_haj"
+        ],
+        "note": "Lands at home. Cheapest flight into Hannover (23 Dec). Plus the bus (~€31–50). The cheapest no-bus Oviedo fare into Hannover is 21 December €107. 23 December Oviedo is €124.",
         "verified": true,
         "fetch": true,
         "adults": 1
       },
       {
         "id": "home-27",
-        "rank": 3,
+        "rank": 2,
         "origin": "OVD",
         "destination": "HAJ",
         "date": "2026-12-21",
@@ -103,14 +70,14 @@
         "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
         "bus": null,
         "badges": [],
-        "note": "Lands at home, no bus. 23 December Oviedo €60 is cheaper.",
+        "note": "Lands at home, no bus. Cheapest Oviedo fare that lands at home. 23 December Oviedo is €124.",
         "verified": true,
         "fetch": true,
         "adults": 1
       },
       {
         "id": "home-22",
-        "rank": 4,
+        "rank": 3,
         "origin": "BIO",
         "destination": "HAJ",
         "date": "2026-12-30",
@@ -135,7 +102,41 @@
         "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
         "bus": "Add a bus from Gijón: about €31–50 and 4.5–6 hours (ALSA + airport bus). Mid-December tickets not live-verified.",
         "badges": [],
-        "note": "Lands at home. Plus the bus versus Oviedo–Hannover €155 that day. From Oviedo, 23 December €60 is the better no-bus option.",
+        "note": "Lands at home. Plus the bus versus Oviedo–Hannover €155 that day. From Oviedo, 21 December €107 is the cheaper no-bus option. 23 December Oviedo is €124.",
+        "verified": true,
+        "fetch": true,
+        "adults": 1
+      },
+      {
+        "id": "home-23",
+        "rank": 4,
+        "origin": "OVD",
+        "destination": "HAJ",
+        "date": "2026-12-23",
+        "dates": [
+          "2026-12-23"
+        ],
+        "price_eur": 124,
+        "price_status": "known",
+        "airline": "Vueling, Iberia",
+        "stops": 1,
+        "via": "BCN",
+        "nonstop": false,
+        "duration": "10h25",
+        "times": "23:00–09:25+1",
+        "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+        "links": [
+          {
+            "date": "2026-12-23",
+            "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"
+          }
+        ],
+        "train_to_haj": "S5 about 15–18 min to Hannover Hbf — you land at home.",
+        "bus": null,
+        "badges": [
+          "haj_ovd"
+        ],
+        "note": "Lands at home, no bus. Rechecked 5 December 2026: €124 (next fare on this search €239). No longer the cheapest into Hannover — Bilbao 23 December €106 plus the bus, or Oviedo 21 December €107 with no bus.",
         "verified": true,
         "fetch": true,
         "adults": 1
@@ -1084,7 +1085,7 @@
           "origin": "OVD",
           "destination": "HAJ",
           "date": "2026-12-23",
-          "price_eur": 60,
+          "price_eur": 124,
           "price_status": "known",
           "airline": "Vueling, Iberia",
           "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDSEFKQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
@@ -1135,10 +1136,10 @@
       {
         "airport": "HAJ",
         "name": "Hannover",
-        "price_eur": 60,
-        "from": "OVD",
+        "price_eur": 106,
+        "from": "BIO",
         "verified": true,
-        "note": "Closest. Cheapest flight is Oviedo 23 Dec €60 — no bus. 21 Dec Oviedo is €107. Bilbao 30 Dec is €112 (add bus). 23 Dec Bilbao is €106. From Oviedo: €60 on 23 Dec, €107 on 21 Dec, €137 on 18 Dec, €144 on 28 Dec, €155 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min."
+        "note": "Closest. Cheapest flight is Bilbao 23 Dec €106 (add bus). Cheapest no-bus Oviedo fare into Hannover is 21 Dec €107. 23 Dec Oviedo is €124 (next fare on that search €239). Bilbao 30 Dec is €112 (add bus). From Oviedo: €107 on 21 Dec, €124 on 23 Dec, €137 on 18 Dec, €144 on 28 Dec, €155 on 30 Dec. Also opened: 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops); 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). S5 about 15–18 min."
       },
       {
         "airport": "HAM",
@@ -1188,13 +1189,13 @@
     "gaps": [
       "Only airports about 2.5 hours or less from Hannover are listed, plus Frankfurt as a backup. Amsterdam, Berlin and Eindhoven are too far, so they are not options here.",
       "No December nonstop from Oviedo to Hannover, Frankfurt, Hamburg or Düsseldorf. Lufthansa’s Oviedo–Frankfurt nonstop starts March 2027. The one confirmed nonstop is Eurowings Bilbao–Düsseldorf.",
-      "Oviedo–Hannover 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops) now loaded — not useful next to €60 on 23 Dec. 21 Dec is €107. 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). 2–3 January still Google Oops.",
+      "Oviedo–Hannover 17 Dec €467 and 26 Dec €363 (Air Europa+KLM, 2 stops) now loaded — not useful next to €107 on 21 Dec. 23 Dec Oviedo is €124 (rechecked 5 Dec; next fare on that search €239). 19 Dec €300; 24 Dec €180 (skip the 34h25 itinerary). 2–3 January still Google Oops.",
       "Bilbao–Frankfurt December calendar was incomplete (only 1–4 January priced, from €127) and is not a recommendation.",
       "Santander–Bremen calendar failed; Santander–Düsseldorf looked expensive where priced. Santander–Hannover calendar from €203, incomplete.",
       "Santiago (SCQ) was not fully scanned; Ryanair from Santander/Santiago does not fly these German airports.",
       "Secondary airports Dortmund, Paderborn, Hahn, Weeze: no useful priced calendar days from Oviedo or Bilbao in this scrape.",
       "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€188 Bilbao–Bremen, €235 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
-      "Fares move; this is a 3 December 2026 snapshot. Recheck before you pay."
+      "Fares move. Only Oviedo → Hannover on 23 December (home-23) was rechecked on 5 December 2026. Every other home option is still from 3 December 2026. Recheck before you pay."
     ]
   },
   "flights": [
@@ -1230,7 +1231,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE0agcIARIDT1ZEcgcIARIDUE1JQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "10:25",
       "duration": "1h 35m",
-      "price_eur": 31
+      "price_eur": 64
     },
     {
       "id": "pmi-ovd-17",
@@ -1279,7 +1280,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE2agcIARIDSEFKcgcIARIDTFBBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "16:50",
       "duration": "5h 00m",
-      "price_eur": 120
+      "price_eur": 140
     },
     {
       "id": "ovd-lpa-16",
@@ -3641,13 +3642,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 111,
-      "partial_eur": 254,
-      "subtotal_eur": 254,
-      "total_eur": 254,
+      "inbound_eur": 144,
+      "partial_eur": 287,
+      "subtotal_eur": 287,
+      "total_eur": 287,
       "total_complete": true,
-      "alt_subtotal_eur": 271,
-      "alt_total_eur": 271
+      "alt_subtotal_eur": 304,
+      "alt_total_eur": 304
     },
     {
       "id": "palma-2",
@@ -3676,13 +3677,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 111,
-      "partial_eur": 332,
-      "subtotal_eur": 332,
-      "total_eur": 332,
+      "inbound_eur": 144,
+      "partial_eur": 365,
+      "subtotal_eur": 365,
+      "total_eur": 365,
       "total_complete": true,
-      "alt_subtotal_eur": 366,
-      "alt_total_eur": 366
+      "alt_subtotal_eur": 399,
+      "alt_total_eur": 399
     },
     {
       "id": "palma-3",
@@ -3712,13 +3713,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 111,
-      "partial_eur": 471,
-      "subtotal_eur": 471,
-      "total_eur": 471,
+      "inbound_eur": 144,
+      "partial_eur": 504,
+      "subtotal_eur": 504,
+      "total_eur": 504,
       "total_complete": true,
-      "alt_subtotal_eur": 509,
-      "alt_total_eur": 509
+      "alt_subtotal_eur": 542,
+      "alt_total_eur": 542
     },
     {
       "id": "palma-7",
@@ -3748,13 +3749,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 111,
-      "partial_eur": 742,
-      "subtotal_eur": 742,
-      "total_eur": 742,
+      "inbound_eur": 144,
+      "partial_eur": 775,
+      "subtotal_eur": 775,
+      "total_eur": 775,
       "total_complete": true,
-      "alt_subtotal_eur": 804,
-      "alt_total_eur": 804
+      "alt_subtotal_eur": 837,
+      "alt_total_eur": 837
     },
     {
       "id": "masp-1",
@@ -3779,8 +3780,8 @@
       "together_missing": false,
       "hotel_missing": true,
       "fra_known": false,
-      "inbound_eur": 196,
-      "partial_eur": 329,
+      "inbound_eur": 216,
+      "partial_eur": 349,
       "subtotal_eur": null,
       "total_eur": null,
       "total_complete": false
@@ -3812,13 +3813,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 196,
-      "partial_eur": 605,
-      "subtotal_eur": 605,
-      "total_eur": 605,
+      "inbound_eur": 216,
+      "partial_eur": 625,
+      "subtotal_eur": 625,
+      "total_eur": 625,
       "total_complete": true,
-      "alt_subtotal_eur": 630,
-      "alt_total_eur": 630
+      "alt_subtotal_eur": 650,
+      "alt_total_eur": 650
     },
     {
       "id": "masp-3",
@@ -3848,13 +3849,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 196,
-      "partial_eur": 439,
-      "subtotal_eur": 439,
-      "total_eur": 439,
+      "inbound_eur": 216,
+      "partial_eur": 459,
+      "subtotal_eur": 459,
+      "total_eur": 459,
       "total_complete": true,
-      "alt_subtotal_eur": 529,
-      "alt_total_eur": 529
+      "alt_subtotal_eur": 549,
+      "alt_total_eur": 549
     },
     {
       "id": "masp-7",
@@ -3918,13 +3919,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 196,
-      "partial_eur": 377,
-      "subtotal_eur": 377,
-      "total_eur": 377,
+      "inbound_eur": 216,
+      "partial_eur": 397,
+      "subtotal_eur": 397,
+      "total_eur": 397,
       "total_complete": true,
-      "alt_subtotal_eur": 404,
-      "alt_total_eur": 404
+      "alt_subtotal_eur": 424,
+      "alt_total_eur": 424
     },
     {
       "id": "lp-2",
@@ -3953,13 +3954,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 196,
-      "partial_eur": 581,
-      "subtotal_eur": 581,
-      "total_eur": 581,
+      "inbound_eur": 216,
+      "partial_eur": 601,
+      "subtotal_eur": 601,
+      "total_eur": 601,
       "total_complete": true,
-      "alt_subtotal_eur": 611,
-      "alt_total_eur": 611
+      "alt_subtotal_eur": 631,
+      "alt_total_eur": 631
     },
     {
       "id": "lp-3",
@@ -3989,13 +3990,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 196,
-      "partial_eur": 454,
-      "subtotal_eur": 454,
-      "total_eur": 454,
+      "inbound_eur": 216,
+      "partial_eur": 474,
+      "subtotal_eur": 474,
+      "total_eur": 474,
       "total_complete": true,
-      "alt_subtotal_eur": 475,
-      "alt_total_eur": 475
+      "alt_subtotal_eur": 495,
+      "alt_total_eur": 495
     },
     {
       "id": "lp-7",
@@ -4321,7 +4322,7 @@
         "ovd-lpa-16",
         "lpa-ovd-19"
       ],
-      "total_eur": 299
+      "total_eur": 319
     },
     {
       "id": "gc-7",
@@ -4339,7 +4340,7 @@
         "ovd-lpa-16",
         "lpa-ovd-22"
       ],
-      "total_eur": 299
+      "total_eur": 319
     }
   ],
   "usd_partials": {
@@ -4350,10 +4351,11 @@
     "itinerary": "Ella HAJ→city; Ali OVD→city; private stay for all N city nights (1, 2, 3 or 7); both city→OVD (2 adults, stored as a pair); days in Asturias at home (no hotel); Ella flies home whenever she chooses. Trip totals do not include her flight home. Totals use the cheapest verified private option (Airbnb 3 Dec vs Booking 22 Nov). Never a shared room.",
     "ovd_fra": "Home flights are listed separately under ella_home. No December nonstop from Oviedo. OVD->FRA 17 Dec 91, 18 Dec 141, 19 Dec 116, 20 Dec 98, 21 Dec 71, 22 Dec 169, 23-24 and 26-31 Dec 71, 25 Dec 91. Rechecked 3 Dec 2026.",
     "needs_check": [
-      "Maspalomas 1n 16–17 Dec: no Airbnb in town within €35–85. Booking search and Google Hotels Axel Beach ~€161. Same LPA flights as Las Palmas 1n. City flights only: 329.",
+      "Maspalomas 1n 16–17 Dec: no Airbnb in town within €35–85. Booking search and Google Hotels Axel Beach ~€161. Same LPA flights as Las Palmas 1n. City flights only: 349.",
       "Booking.com hotel euro prices: last checked 22 Nov 2026 except Brick Palma 3n and NV Palacio 7n on 3 Dec — others recheck live.",
       "ALSA buses Gijón→BIO/SDR for Ella’s home flight: mid-December tickets not live-verified.",
-      "Airbnb listings shown unavailable on 3 Dec keep their earlier price - unconfirmed, recheck live."
+      "Airbnb listings shown unavailable on 3 Dec keep their earlier price - unconfirmed, recheck live.",
+      "5 Dec 2026 was a sample Google Flights recheck of seven trip/home legs only. Hotels, Airbnb and all other flights stay on their earlier checked dates."
     ]
   }
 }

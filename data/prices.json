@@ -1,11 +1,11 @@
 {
-  "snapshot": "2026-12-05",
+  "snapshot": "2026-12-06",
   "hotels_checked": "2026-11-22",
   "rooms_checked": "2026-12-03",
-  "home_flights_checked": "2026-12-05",
+  "home_flights_checked": "2026-12-06",
   "usd_to_eur": 0.911,
   "ella_home": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "window_start": "2026-12-17",
     "window_end": "2027-01-04",
     "options": [
@@ -675,8 +675,40 @@
         "adults": 1
       },
       {
-        "id": "home-13",
+        "id": "home-08",
         "rank": 21,
+        "origin": "OVD",
+        "destination": "FRA",
+        "date": "2026-12-24",
+        "dates": [
+          "2026-12-24"
+        ],
+        "price_eur": 60,
+        "price_status": "known",
+        "airline": "Air Europa",
+        "stops": 1,
+        "via": "MAD",
+        "nonstop": false,
+        "duration": "7h20 or 12h40",
+        "times": "10:35–17:55 or 21:05–09:45+1",
+        "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+        "links": [
+          {
+            "date": "2026-12-24",
+            "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"
+          }
+        ],
+        "train_to_haj": "ICE about 2h20 from Flughafen Fernbahnhof.",
+        "bus": null,
+        "badges": [],
+        "note": "Backup option. Rechecked 6 December 2026: €60. Cheapest confirmed Oviedo–Frankfurt in this window. Not in the city trip totals.",
+        "verified": true,
+        "fetch": true,
+        "adults": 1
+      },
+      {
+        "id": "home-13",
+        "rank": 22,
         "origin": "OVD",
         "destination": "FRA",
         "date": "2026-12-21",
@@ -707,14 +739,13 @@
         "adults": 1
       },
       {
-        "id": "home-08",
-        "rank": 22,
+        "id": "home-28",
+        "rank": 23,
         "origin": "OVD",
         "destination": "FRA",
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "dates": [
           "2026-12-23",
-          "2026-12-24",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
@@ -730,12 +761,8 @@
         "nonstop": false,
         "duration": "7h20 or 12h40",
         "times": "10:35–17:55 or 21:05–09:45+1",
-        "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+        "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
         "links": [
-          {
-            "date": "2026-12-24",
-            "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"
-          },
           {
             "date": "2026-12-23",
             "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en"
@@ -768,14 +795,14 @@
         "train_to_haj": "ICE about 2h20 from Flughafen Fernbahnhof.",
         "bus": null,
         "badges": [],
-        "note": "Backup option. Cheapest confirmed Oviedo–Frankfurt in this window (€71), also 21 Dec. 25 Dec is €91. Morning 7h20 on several dates (21, 24, 29, 31 December).",
+        "note": "Backup option. Late-December Oviedo–Frankfurt cluster from the earlier check (€71). 24 December is now €60. 21 December is also €71. 25 December is €91.",
         "verified": true,
         "fetch": true,
         "adults": 1
       },
       {
         "id": "home-20",
-        "rank": 23,
+        "rank": 24,
         "origin": "OVD",
         "destination": "FRA",
         "date": "2026-12-17",
@@ -807,7 +834,7 @@
       },
       {
         "id": "home-14",
-        "rank": 24,
+        "rank": 25,
         "origin": "SDR",
         "destination": "FRA",
         "date": "2026-12-28",
@@ -943,7 +970,7 @@
           "origin": "OVD",
           "destination": "FRA",
           "date": "2026-12-24",
-          "price_eur": 71,
+          "price_eur": 60,
           "price_status": "known",
           "airline": "Air Europa",
           "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
@@ -1160,10 +1187,10 @@
       {
         "airport": "FRA",
         "name": "Frankfurt",
-        "price_eur": 71,
+        "price_eur": 60,
         "from": "OVD",
         "verified": true,
-        "note": "Backup. Air Europa via Madrid, 21, 23–24 and 26–31 Dec €71. 17 Dec €91, 18 Dec €141, 19 Dec €116, 20 Dec €98, 22 Dec €169, 25 Dec €91. ICE about 2h20 from Flughafen Fernbahnhof."
+        "note": "Backup. Air Europa via Madrid, 24 Dec €60 (rechecked 6 Dec 2026). 21, 23 and 26–31 Dec €71 from the earlier check. 17 Dec €91, 18 Dec €141, 19 Dec €116, 20 Dec €98, 22 Dec €169, 25 Dec €91. ICE about 2h20 from Flughafen Fernbahnhof."
       },
       {
         "airport": "BRE",
@@ -1195,7 +1222,7 @@
       "Santiago (SCQ) was not fully scanned; Ryanair from Santander/Santiago does not fly these German airports.",
       "Secondary airports Dortmund, Paderborn, Hahn, Weeze: no useful priced calendar days from Oviedo or Bilbao in this scrape.",
       "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€188 Bilbao–Bremen, €235 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
-      "Fares move. Only Oviedo → Hannover on 23 December (home-23) was rechecked on 5 December 2026. Every other home option is still from 3 December 2026. Recheck before you pay."
+      "Fares move. 6 December 2026 rechecked only Oviedo → Frankfurt on 24 December among home options (now €60). Oviedo → Hannover on 23 December is still from 5 December. Every other home option is still from 3 December 2026. Recheck before you pay."
     ]
   },
   "flights": [
@@ -1214,7 +1241,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE0agcIARIDSEFKcgcIARIDUE1JQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "10:25",
       "duration": "2h 30m",
-      "price_eur": 80
+      "price_eur": 72
     },
     {
       "id": "ovd-pmi-14",
@@ -1231,7 +1258,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE0agcIARIDT1ZEcgcIARIDUE1JQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "10:25",
       "duration": "1h 35m",
-      "price_eur": 64
+      "price_eur": 53
     },
     {
       "id": "pmi-ovd-17",
@@ -1280,7 +1307,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE2agcIARIDSEFKcgcIARIDTFBBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "16:50",
       "duration": "5h 00m",
-      "price_eur": 140
+      "price_eur": 130
     },
     {
       "id": "ovd-lpa-16",
@@ -1297,7 +1324,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE2agcIARIDT1ZEcgcIARIDTFBBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "17:05",
       "duration": "7h 30m",
-      "price_eur": 76
+      "price_eur": 67
     },
     {
       "id": "ovd-lpa-16-binter",
@@ -1329,7 +1356,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTFBBcgcIARIDT1ZEQAFAAUgBcAGCAQsI____________AZgBAg&curr=EUR&hl=en",
       "arrive": "22:40",
       "duration": "2h 55m",
-      "price_eur": 103
+      "price_eur": 60
     },
     {
       "id": "haj-lpa-15",
@@ -1414,7 +1441,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE1agcIARIDT1ZEcgcIARIDQUdQQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "17:10",
       "duration": "1h 35m",
-      "price_eur": 36
+      "price_eur": 31
     },
     {
       "id": "agp-ovd-18",
@@ -1431,7 +1458,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDQUdQcgcIARIDT1ZEQAFAAUgBcAGCAQsI____________AZgBAg&curr=EUR&hl=en",
       "arrive": "15:00",
       "duration": "1h 40m",
-      "price_eur": 153
+      "price_eur": 144
     },
     {
       "id": "haj-agp-18",
@@ -1448,7 +1475,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDSEFKcgcIARIDQUdQQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "10:40",
       "duration": "3h 30m",
-      "price_eur": 115
+      "price_eur": 105
     },
     {
       "id": "ovd-agp-18",
@@ -1495,7 +1522,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE1agcIARIDSEFKcgcIARIDQkNOQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "12:40",
       "duration": "2h 30m",
-      "price_eur": 126
+      "price_eur": 120
     },
     {
       "id": "ovd-bcn-15",
@@ -1512,7 +1539,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE1agcIARIDT1ZEcgcIARIDQkNOQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "22:30",
       "duration": "1h 35m",
-      "price_eur": 46
+      "price_eur": 43
     },
     {
       "id": "bcn-ovd-18",
@@ -1529,7 +1556,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDQkNOcgcIARIDT1ZEQAFAAUgBcAGCAQsI____________AZgBAg&curr=EUR&hl=en",
       "arrive": "09:45",
       "duration": "4h 00m",
-      "price_eur": 165
+      "price_eur": 154
     },
     {
       "id": "bcn-ovd-22",
@@ -1631,7 +1658,7 @@
       "gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
       "arrive": "17:55",
       "duration": "7h 20m",
-      "price_eur": 71
+      "price_eur": 60
     },
     {
       "id": "ovd-fra-25",
@@ -3642,13 +3669,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 144,
-      "partial_eur": 287,
-      "subtotal_eur": 287,
-      "total_eur": 287,
+      "inbound_eur": 125,
+      "partial_eur": 268,
+      "subtotal_eur": 268,
+      "total_eur": 268,
       "total_complete": true,
-      "alt_subtotal_eur": 304,
-      "alt_total_eur": 304
+      "alt_subtotal_eur": 285,
+      "alt_total_eur": 285
     },
     {
       "id": "palma-2",
@@ -3677,13 +3704,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 144,
-      "partial_eur": 365,
-      "subtotal_eur": 365,
-      "total_eur": 365,
+      "inbound_eur": 125,
+      "partial_eur": 346,
+      "subtotal_eur": 346,
+      "total_eur": 346,
       "total_complete": true,
-      "alt_subtotal_eur": 399,
-      "alt_total_eur": 399
+      "alt_subtotal_eur": 380,
+      "alt_total_eur": 380
     },
     {
       "id": "palma-3",
@@ -3713,13 +3740,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 144,
-      "partial_eur": 504,
-      "subtotal_eur": 504,
-      "total_eur": 504,
+      "inbound_eur": 125,
+      "partial_eur": 485,
+      "subtotal_eur": 485,
+      "total_eur": 485,
       "total_complete": true,
-      "alt_subtotal_eur": 542,
-      "alt_total_eur": 542
+      "alt_subtotal_eur": 523,
+      "alt_total_eur": 523
     },
     {
       "id": "palma-7",
@@ -3749,13 +3776,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 144,
-      "partial_eur": 775,
-      "subtotal_eur": 775,
-      "total_eur": 775,
+      "inbound_eur": 125,
+      "partial_eur": 756,
+      "subtotal_eur": 756,
+      "total_eur": 756,
       "total_complete": true,
-      "alt_subtotal_eur": 837,
-      "alt_total_eur": 837
+      "alt_subtotal_eur": 818,
+      "alt_total_eur": 818
     },
     {
       "id": "masp-1",
@@ -3780,8 +3807,8 @@
       "together_missing": false,
       "hotel_missing": true,
       "fra_known": false,
-      "inbound_eur": 216,
-      "partial_eur": 349,
+      "inbound_eur": 197,
+      "partial_eur": 330,
       "subtotal_eur": null,
       "total_eur": null,
       "total_complete": false
@@ -3813,13 +3840,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 216,
-      "partial_eur": 625,
-      "subtotal_eur": 625,
-      "total_eur": 625,
+      "inbound_eur": 197,
+      "partial_eur": 606,
+      "subtotal_eur": 606,
+      "total_eur": 606,
       "total_complete": true,
-      "alt_subtotal_eur": 650,
-      "alt_total_eur": 650
+      "alt_subtotal_eur": 631,
+      "alt_total_eur": 631
     },
     {
       "id": "masp-3",
@@ -3849,13 +3876,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 216,
-      "partial_eur": 459,
-      "subtotal_eur": 459,
-      "total_eur": 459,
+      "inbound_eur": 197,
+      "partial_eur": 397,
+      "subtotal_eur": 397,
+      "total_eur": 397,
       "total_complete": true,
-      "alt_subtotal_eur": 549,
-      "alt_total_eur": 549
+      "alt_subtotal_eur": 487,
+      "alt_total_eur": 487
     },
     {
       "id": "masp-7",
@@ -3919,13 +3946,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 216,
-      "partial_eur": 397,
-      "subtotal_eur": 397,
-      "total_eur": 397,
+      "inbound_eur": 197,
+      "partial_eur": 378,
+      "subtotal_eur": 378,
+      "total_eur": 378,
       "total_complete": true,
-      "alt_subtotal_eur": 424,
-      "alt_total_eur": 424
+      "alt_subtotal_eur": 405,
+      "alt_total_eur": 405
     },
     {
       "id": "lp-2",
@@ -3954,13 +3981,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 216,
-      "partial_eur": 601,
-      "subtotal_eur": 601,
-      "total_eur": 601,
+      "inbound_eur": 197,
+      "partial_eur": 582,
+      "subtotal_eur": 582,
+      "total_eur": 582,
       "total_complete": true,
-      "alt_subtotal_eur": 631,
-      "alt_total_eur": 631
+      "alt_subtotal_eur": 612,
+      "alt_total_eur": 612
     },
     {
       "id": "lp-3",
@@ -3990,13 +4017,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 216,
-      "partial_eur": 474,
-      "subtotal_eur": 474,
-      "total_eur": 474,
+      "inbound_eur": 197,
+      "partial_eur": 412,
+      "subtotal_eur": 412,
+      "total_eur": 412,
       "total_complete": true,
-      "alt_subtotal_eur": 495,
-      "alt_total_eur": 495
+      "alt_subtotal_eur": 433,
+      "alt_total_eur": 433
     },
     {
       "id": "lp-7",
@@ -4061,13 +4088,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 151,
-      "partial_eur": 314,
-      "subtotal_eur": 314,
-      "total_eur": 314,
+      "inbound_eur": 141,
+      "partial_eur": 304,
+      "subtotal_eur": 304,
+      "total_eur": 304,
       "total_complete": true,
-      "alt_subtotal_eur": 343,
-      "alt_total_eur": 343
+      "alt_subtotal_eur": 333,
+      "alt_total_eur": 333
     },
     {
       "id": "malaga-2",
@@ -4096,13 +4123,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 151,
-      "partial_eur": 416,
-      "subtotal_eur": 416,
-      "total_eur": 416,
+      "inbound_eur": 141,
+      "partial_eur": 406,
+      "subtotal_eur": 406,
+      "total_eur": 406,
       "total_complete": true,
-      "alt_subtotal_eur": 432,
-      "alt_total_eur": 432
+      "alt_subtotal_eur": 422,
+      "alt_total_eur": 422
     },
     {
       "id": "malaga-3",
@@ -4130,13 +4157,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 250,
-      "partial_eur": 518,
-      "subtotal_eur": 518,
-      "total_eur": 518,
+      "inbound_eur": 245,
+      "partial_eur": 504,
+      "subtotal_eur": 504,
+      "total_eur": 504,
       "total_complete": true,
-      "alt_subtotal_eur": 552,
-      "alt_total_eur": 552
+      "alt_subtotal_eur": 538,
+      "alt_total_eur": 538
     },
     {
       "id": "malaga-7",
@@ -4164,13 +4191,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 151,
-      "partial_eur": 556,
-      "subtotal_eur": 556,
-      "total_eur": 556,
+      "inbound_eur": 141,
+      "partial_eur": 546,
+      "subtotal_eur": 546,
+      "total_eur": 546,
       "total_complete": true,
-      "alt_subtotal_eur": 678,
-      "alt_total_eur": 678
+      "alt_subtotal_eur": 668,
+      "alt_total_eur": 668
     },
     {
       "id": "bcn-1",
@@ -4199,13 +4226,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 172,
-      "partial_eur": 330,
-      "subtotal_eur": 330,
-      "total_eur": 330,
+      "inbound_eur": 163,
+      "partial_eur": 321,
+      "subtotal_eur": 321,
+      "total_eur": 321,
       "total_complete": true,
-      "alt_subtotal_eur": 353,
-      "alt_total_eur": 353
+      "alt_subtotal_eur": 344,
+      "alt_total_eur": 344
     },
     {
       "id": "bcn-2",
@@ -4234,13 +4261,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 172,
-      "partial_eur": 414,
-      "subtotal_eur": 414,
-      "total_eur": 414,
+      "inbound_eur": 163,
+      "partial_eur": 405,
+      "subtotal_eur": 405,
+      "total_eur": 405,
       "total_complete": true,
-      "alt_subtotal_eur": 481,
-      "alt_total_eur": 481
+      "alt_subtotal_eur": 472,
+      "alt_total_eur": 472
     },
     {
       "id": "bcn-3",
@@ -4269,13 +4296,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 172,
-      "partial_eur": 463,
-      "subtotal_eur": 463,
-      "total_eur": 463,
+      "inbound_eur": 163,
+      "partial_eur": 443,
+      "subtotal_eur": 443,
+      "total_eur": 443,
       "total_complete": true,
-      "alt_subtotal_eur": 484,
-      "alt_total_eur": 484
+      "alt_subtotal_eur": 464,
+      "alt_total_eur": 464
     },
     {
       "id": "bcn-7",
@@ -4305,13 +4332,13 @@
       "together_missing": false,
       "hotel_missing": false,
       "fra_known": false,
-      "inbound_eur": 172,
-      "partial_eur": 747,
-      "subtotal_eur": 747,
-      "total_eur": 747,
+      "inbound_eur": 163,
+      "partial_eur": 738,
+      "subtotal_eur": 738,
+      "total_eur": 738,
       "total_complete": true,
-      "alt_subtotal_eur": 764,
-      "alt_total_eur": 764
+      "alt_subtotal_eur": 755,
+      "alt_total_eur": 755
     }
   ],
   "bundles": [
@@ -4322,7 +4349,7 @@
         "ovd-lpa-16",
         "lpa-ovd-19"
       ],
-      "total_eur": 319
+      "total_eur": 257
     },
     {
       "id": "gc-7",
@@ -4340,7 +4367,7 @@
         "ovd-lpa-16",
         "lpa-ovd-22"
       ],
-      "total_eur": 319
+      "total_eur": 300
     }
   ],
   "usd_partials": {
@@ -4349,13 +4376,13 @@
   },
   "notes": {
     "itinerary": "Ella HAJ→city; Ali OVD→city; private stay for all N city nights (1, 2, 3 or 7); both city→OVD (2 adults, stored as a pair); days in Asturias at home (no hotel); Ella flies home whenever she chooses. Trip totals do not include her flight home. Totals use the cheapest verified private option (Airbnb 3 Dec vs Booking 22 Nov). Never a shared room.",
-    "ovd_fra": "Home flights are listed separately under ella_home. No December nonstop from Oviedo. OVD->FRA 17 Dec 91, 18 Dec 141, 19 Dec 116, 20 Dec 98, 21 Dec 71, 22 Dec 169, 23-24 and 26-31 Dec 71, 25 Dec 91. Rechecked 3 Dec 2026.",
+    "ovd_fra": "Home flights are listed separately under ella_home. No December nonstop from Oviedo. OVD->FRA 17 Dec 91, 18 Dec 141, 19 Dec 116, 20 Dec 98, 21 Dec 71, 22 Dec 169, 24 Dec 60, 23 and 26-31 Dec 71, 25 Dec 91. 24 Dec rechecked 6 Dec 2026; other FRA dates from the earlier check.",
     "needs_check": [
-      "Maspalomas 1n 16–17 Dec: no Airbnb in town within €35–85. Booking search and Google Hotels Axel Beach ~€161. Same LPA flights as Las Palmas 1n. City flights only: 349.",
+      "Maspalomas 1n 16–17 Dec: no Airbnb in town within €35–85. Booking search and Google Hotels Axel Beach ~€161. Same LPA flights as Las Palmas 1n. City flights only: 330.",
       "Booking.com hotel euro prices: last checked 22 Nov 2026 except Brick Palma 3n and NV Palacio 7n on 3 Dec — others recheck live.",
       "ALSA buses Gijón→BIO/SDR for Ella’s home flight: mid-December tickets not live-verified.",
       "Airbnb listings shown unavailable on 3 Dec keep their earlier price - unconfirmed, recheck live.",
-      "5 Dec 2026 was a sample Google Flights recheck of seven trip/home legs only. Hotels, Airbnb and all other flights stay on their earlier checked dates."
+      "6 Dec 2026 was a sample Google Flights recheck of listed trip legs plus OVD→FRA 24 Dec. Hotels, Airbnb and all other flights stay on their earlier checked dates. Palma 17 Dec return stays €184 — a cheaper self-transfer was not used. OVD→HAJ 21 Dec stays €107."
     ]
   }
 }

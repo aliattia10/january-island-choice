@@ -1,6 +1,7 @@
 """Confirmed Ella home-flight options from Google Flights.
 
-3 Dec 2026 snapshot, except OVD→HAJ 23 Dec (home-23) rechecked 5 Dec 2026.
+3 Dec 2026 snapshot, except OVD→HAJ 23 Dec (home-23) rechecked 5 Dec 2026
+and OVD→FRA 24 Dec (home-08) rechecked 6 Dec 2026.
 
 Do not invent airline, times, or prices. Calendar-only / unverified rows
 are labelled as such. gf() is passed in so generated extra-date URLs match
@@ -162,21 +163,28 @@ def payload(gf) -> dict:
             primary="2026-12-17",
         ),
         opt(
-            8, "OVD", "FRA", [
-                "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27",
+            8, "OVD", "FRA", ["2026-12-24"], 60, "Air Europa", 1, "MAD",
+            "7h20 or 12h40", "10:35–17:55 or 21:05–09:45+1",
+            "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+            note="Backup option. Rechecked 6 December 2026: €60. Cheapest confirmed Oviedo–Frankfurt in this window. Not in the city trip totals.",
+            primary="2026-12-24",
+        ),
+        opt(
+            28, "OVD", "FRA", [
+                "2026-12-23", "2026-12-26", "2026-12-27",
                 "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31",
             ], 71, "Air Europa", 1, "MAD",
             "7h20 or 12h40", "10:35–17:55 or 21:05–09:45+1",
-            "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
+            "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDT1ZEcgcIARIDRlJBQAFIAXABggELCP___________wGYAQI&curr=EUR&hl=en",
             extra_links=[
                 {"date": d, "gf_url": gf(d, "OVD", "FRA", 1)}
                 for d in [
-                    "2026-12-23", "2026-12-26", "2026-12-27",
+                    "2026-12-26", "2026-12-27",
                     "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31",
                 ]
             ],
-            note="Backup option. Cheapest confirmed Oviedo–Frankfurt in this window (€71), also 21 Dec. 25 Dec is €91. Morning 7h20 on several dates (21, 24, 29, 31 December).",
-            primary="2026-12-24",
+            note="Backup option. Late-December Oviedo–Frankfurt cluster from the earlier check (€71). 24 December is now €60. 21 December is also €71. 25 December is €91.",
+            primary="2026-12-23",
         ),
         opt(
             13, "OVD", "FRA", ["2026-12-21"], 71, "Air Europa", 1, "MAD",
@@ -293,7 +301,7 @@ def payload(gf) -> dict:
         ("2026-12-21", 71, "Air Europa"),
         ("2026-12-22", 169, "Air Europa"),
         ("2026-12-23", 71, "Air Europa"),
-        ("2026-12-24", 71, "Air Europa"),
+        ("2026-12-24", 60, "Air Europa"),
         ("2026-12-25", 91, "Air Europa"),
         ("2026-12-26", 71, "Air Europa"),
         ("2026-12-27", 71, "Air Europa"),
@@ -335,7 +343,7 @@ def payload(gf) -> dict:
         row["rank"] = i
 
     return {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "window_start": "2026-12-17",
         "window_end": "2027-01-04",
         "options": options,
@@ -369,10 +377,10 @@ def payload(gf) -> dict:
             {
                 "airport": "FRA",
                 "name": "Frankfurt",
-                "price_eur": 71,
+                "price_eur": 60,
                 "from": "OVD",
                 "verified": True,
-                "note": "Backup. Air Europa via Madrid, 21, 23–24 and 26–31 Dec €71. 17 Dec €91, 18 Dec €141, 19 Dec €116, 20 Dec €98, 22 Dec €169, 25 Dec €91. ICE about 2h20 from Flughafen Fernbahnhof.",
+                "note": "Backup. Air Europa via Madrid, 24 Dec €60 (rechecked 6 Dec 2026). 21, 23 and 26–31 Dec €71 from the earlier check. 17 Dec €91, 18 Dec €141, 19 Dec €116, 20 Dec €98, 22 Dec €169, 25 Dec €91. ICE about 2h20 from Flughafen Fernbahnhof.",
             },
             {
                 "airport": "BRE",
@@ -404,6 +412,6 @@ def payload(gf) -> dict:
             "Santiago (SCQ) was not fully scanned; Ryanair from Santander/Santiago does not fly these German airports.",
             "Secondary airports Dortmund, Paderborn, Hahn, Weeze: no useful priced calendar days from Oviedo or Bilbao in this scrape.",
             "Bremen and Cologne are listed because they are near Hannover, but the cheapest verified fares (€188 Bilbao–Bremen, €235 Bilbao–Cologne) are still much worse than Hamburg or Düsseldorf.",
-            "Fares move. Only Oviedo → Hannover on 23 December (home-23) was rechecked on 5 December 2026. Every other home option is still from 3 December 2026. Recheck before you pay.",
+            "Fares move. 6 December 2026 rechecked only Oviedo → Frankfurt on 24 December among home options (now €60). Oviedo → Hannover on 23 December is still from 5 December. Every other home option is still from 3 December 2026. Recheck before you pay.",
         ],
     }
